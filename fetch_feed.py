@@ -1,7 +1,7 @@
-"""Refresh data/feed.json with recent Indian tech-policy headlines.
+"""Refresh feed.json with recent Indian tech-policy headlines.
 
 Runs daily on GitHub Actions. Uses only the Python standard library.
-Sources and keywords live in data/feeds.json, so they can be edited
+Sources and keywords live in feeds.json, so they can be edited
 without touching this script. A feed that fails is skipped; the rest
 still update, and headlines already saved are kept for `keep_days`.
 """
@@ -15,9 +15,9 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-CONFIG = ROOT / "data" / "feeds.json"
-OUT = ROOT / "data" / "feed.json"
+ROOT = Path(__file__).resolve().parent  # all files sit in the top folder of the repository
+CONFIG = ROOT / "feeds.json"
+OUT = ROOT / "feed.json"
 UA = "Mozilla/5.0 (compatible; IndiaTechPolicyTracker/1.0; +https://github.com)"
 ATOM = "{http://www.w3.org/2005/Atom}"
 

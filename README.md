@@ -10,21 +10,21 @@ Compiled by Kanksshi Agarwal. Live site: https://anushka0agarwal.github.io/India
 |---|---|---|
 | **Latest headlines** list refreshes from news and regulator feeds | Every day, 07:45 India time | No |
 | Deadline countdowns and the timeline move forward; past dates drop off | Every time the page opens | No |
-| Register entries are checked and updated | Whenever the author reviews them | Yes: edit `data/entries.json` |
+| Register entries are checked and updated | Whenever the author reviews them | Yes: edit `entries.json` |
 
 ## Files
 
-- `index.html`: the page. It reads everything from the `data` folder.
-- `data/entries.json`: the register entries. Edit this to change the page.
-- `data/feed.json`: the headlines list, written by the daily job.
-- `data/feeds.json`: which news feeds the daily job reads, and the keywords it filters by.
-- `scripts/fetch_feed.py`: the daily headlines job.
-- `scripts/draft_updates.py`: an optional weekly Claude job (needs a paid API key; not switched on).
+- `index.html`: the page. It reads everything from the same folder.
+- `entries.json`: the register entries. Edit this to change the page.
+- `feed.json`: the headlines list, written by the daily job.
+- `feeds.json`: which news feeds the daily job reads, and the keywords it filters by.
+- `fetch_feed.py`: the daily headlines job.
+- `draft_updates.py`: an optional weekly Claude job (needs a paid API key; not switched on).
 - `.github/workflows/site.yml`: the schedule that runs the daily job and publishes the site.
 
 ## Editing an entry by hand
 
-Open `data/entries.json` on GitHub, click the pencil icon, change the text between quotation marks, and click **Commit changes**. The site republishes within about two minutes.
+Open `entries.json` on GitHub, click the pencil icon, change the text between quotation marks, and click **Commit changes**. The site republishes within about two minutes.
 
 Each entry has these fields:
 

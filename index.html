@@ -226,7 +226,7 @@ function renderFeed(f){
 
 async function load(){
   try{
-    const r=await fetch("data/entries.json",{cache:"no-cache"});const data=await r.json();D=data.entries||[];
+    const r=await fetch("entries.json",{cache:"no-cache"});const data=await r.json();D=data.entries||[];
     document.getElementById("asof").textContent="Register of open files · as of "+fmt(day(data.as_of));
     document.getElementById("lede").textContent=D.length+" live developments in Indian AI, data, platform, fintech, gaming and electronics policy, each with who it affects and what a company operating in India should do about it.";
     if(data.pending&&data.pending.length){const p=data.pending;document.getElementById("pending").innerHTML="<strong>Pending with no date:</strong> "+esc(p.length>1?p.slice(0,-1).join(", ")+" and "+p[p.length-1]:p[0])+"."}
@@ -234,7 +234,7 @@ async function load(){
     chips(document.getElementById("f-status"),Object.keys(S),ft,v=>ft=v);
     renderDeadlines();render();
   }catch(e){document.getElementById("reg").innerHTML='<p class="empty">The register could not load. Refresh the page to try again.</p>'}
-  try{const r=await fetch("data/feed.json",{cache:"no-cache"});if(r.ok)renderFeed(await r.json())}catch(e){}
+  try{const r=await fetch("feed.json",{cache:"no-cache"});if(r.ok)renderFeed(await r.json())}catch(e){}
 }
 load();
 </script>
