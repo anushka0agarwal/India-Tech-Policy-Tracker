@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Twenty live Indian AI and tech policy developments with deadlines, who is affected and what to do.">
-<meta name="author" content="Kanksshi Agarwal">
 <title>India Tech Policy Tracker</title>
+<meta name="description" content="Live developments in Indian AI, data, platform, fintech, gaming and electronics policy, with deadlines, who is affected and what to do.">
+<meta name="author" content="Kanksshi Agarwal">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
 <style>
 /* Layout: a gazette-style register. Deadlines strip on top, then one filterable register of entries, each row = what happened / who is affected / what to do. */
@@ -97,193 +97,146 @@ h2{font-family:var(--display);font-weight:600;font-size:22px;margin:0 0 4px}
 
 footer{border-top:1px solid var(--rule);padding-top:16px;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:75ch}
 footer p{margin:0}
-</style>
 
+.track{height:auto;min-height:118px}
+.mlabel{width:190px}
+.updated{font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:1px 7px;border-radius:4px;white-space:nowrap}
+.feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-top:1px solid var(--rule)}
+.feed li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding-block:10px;border-bottom:1px solid var(--rule);font-size:14px}
+.feed .fd{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.feed .fs{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.feed a{color:var(--ink);text-decoration:none}
+.feed a:hover{color:var(--accent);text-decoration:underline}
+.morebtn{margin-top:12px;font:inherit;font-size:13px;padding:6px 12px;border-radius:6px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.morebtn:hover{border-color:var(--accent)}
+@media (max-width:560px){ .feed li{grid-template-columns:1fr;gap:2px} }
+</style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Register of open files · as of 5 October 2026</div>
+    <div class="eyebrow" id="asof">Register of open files</div>
     <h1>India Tech Policy Tracker</h1>
-    <p class="lede">Twenty live developments in Indian AI, data, platform, fintech, gaming and electronics policy, each with who it affects and what a company operating in India should do about it.</p>
+    <p class="lede" id="lede">Live developments in Indian AI, data, platform, fintech, gaming and electronics policy, each with who it affects and what a company operating in India should do about it.</p>
     <p class="byline">Compiled by <strong>Kanksshi Agarwal</strong></p>
   </header>
 
   <section aria-labelledby="h-dl">
     <h2 id="h-dl">Dated deadlines ahead</h2>
-    <p class="sub">Three dates are fixed. MeitY said on 14 August 2026 that the data protection timelines will not be extended.</p>
-    <div class="track" aria-hidden="true">
-      <div class="line"></div>
-      <div class="tick" style="left:0%"><span>Oct 2026</span></div>
-      <div class="tick" style="left:12.8%"></div>
-      <div class="tick" style="left:25.2%"><span>Dec</span></div>
-      <div class="tick" style="left:38%"></div>
-      <div class="tick" style="left:50.8%"><span>Feb 2027</span></div>
-      <div class="tick" style="left:62.4%"></div>
-      <div class="tick" style="left:75.2%"><span>Apr</span></div>
-      <div class="tick" style="left:87.6%"></div>
-      <div class="tick" style="left:100%"></div>
-      <div class="today" style="left:1.7%"><span>5 Oct</span></div>
-      <div class="mark" style="left:17.8%"></div>
-      <div class="mlabel" style="left:13%"><b>13 Nov 2026</b>Consent Manager registration opens <i data-until="2026-11-13"></i></div>
-      <div class="mark" style="left:62%"></div>
-      <div class="mlabel c" style="left:62%"><b>28 Feb 2027</b>SEBI IT Resilience Index operational <i data-until="2027-02-28"></i></div>
-      <div class="mark" style="left:92.6%"></div>
-      <div class="mlabel r" style="left:100%"><b>13 May 2027</b>Full data protection obligations apply <i data-until="2027-05-13"></i></div>
-    </div>
-    <ul class="dl-list">
-      <li><b>13 Nov 2026</b>Consent Manager registration opens <i data-until="2026-11-13"></i></li>
-      <li><b>28 Feb 2027</b>SEBI IT Resilience Index operational <i data-until="2027-02-28"></i></li>
-      <li><b>13 May 2027</b>Full data protection obligations apply <i data-until="2027-05-13"></i></li>
-    </ul>
-    <p class="undated"><strong>Pending with no date:</strong> a draft of the dedicated AI law, the Digital Competition Bill, RBI's final model risk guidance, Part 2 of the copyright working paper, and the Supreme Court ruling on the Online Gaming Act.</p>
+    <p class="sub">Fixed dates still to come. Past dates drop off on their own.</p>
+    <div class="track" id="track" aria-hidden="true"></div>
+    <ul class="dl-list" id="dl-list"></ul>
+    <p class="undated" id="pending"></p>
   </section>
 
   <section aria-labelledby="h-reg">
     <h2 id="h-reg">The register</h2>
-    <p class="sub">Deadlines first, then newest first. Filter by sector or status.</p>
+    <p class="sub">Upcoming dates first, then newest first. Filter by sector or status.</p>
     <div class="filters">
       <div class="frow" id="f-sector"><span class="flabel">Sector</span></div>
       <div class="frow" id="f-status"><span class="flabel">Status</span></div>
     </div>
     <p class="count" id="count" aria-live="polite"></p>
-    <div class="reg" id="reg"></div>
+    <div class="reg" id="reg"><p class="empty">Loading entries…</p></div>
+  </section>
+
+  <section aria-labelledby="h-feed" id="feed-section" hidden>
+    <h2 id="h-feed">Latest headlines</h2>
+    <p class="sub" id="feed-sub">Collected automatically each morning from official and press feeds. Not yet analysed; significant items move into the register after review.</p>
+    <ul class="feed" id="feed"></ul>
+    <button class="morebtn" id="feed-more" type="button" hidden></button>
   </section>
 
   <footer>
-    <p><strong>Method.</strong> Each entry links to the source it was checked against: government releases where available, otherwise law-firm briefings and trade press. Dates are as reported by those sources. The "what to do" notes are the author's own reading and are not legal advice.</p>
-    <p>Court listings change quickly. Confirm hearing dates against the court's cause list before relying on them.</p>
+    <p><strong>Method.</strong> Each register entry links to the source it was checked against: government releases where available, otherwise law-firm briefings and trade press. Dates are as reported by those sources. The "What to do" notes are the author's own reading and are not legal advice.</p>
+    <p>Headlines refresh automatically each morning. Register entries are reviewed and updated by the author.</p>
   </footer>
 </div>
 
 <script>
 const S={force:"In force",deadline:"Deadline ahead",draft:"Draft or consultation",court:"In court",watch:"Watch"};
-const D=[
-{sec:"Data protection",st:"deadline",date:"2026-11-13",shown:"13 Nov 2026",title:"Consent Manager registration opens",body:"MeitY · Data Protection Board",
- what:"Rule 4 of the DPDP Rules takes effect one year after notification. Indian-incorporated companies with net worth of at least ₹2 crore can register as Consent Managers, and the Board gains enforcement power over them.",
- who:"Consumer platforms, banks, insurers, health and ad-tech firms that collect consent at scale; would-be Consent Managers.",
- so:"Decide now whether to build, buy or integrate with a Consent Manager. The consent APIs take longer than the six months left before full obligations.",
- src:[["Mondaq, 24 Sep 2026","https://www.mondaq.com/india/privacy-protection/1846732/the-digital-personal-data-protection-consent-manager-framework-what-data-fiduciaries-must-do-before-the-november-2026-deadline"],["IAPP, 10 Sep 2026","https://iapp.org/news/a/notes-from-the-asia-pacific-region-ai-ambitions-dpdpa-compliance-and-new-digital-governance-frameworks"]]},
-{sec:"Fintech",st:"deadline",date:"2027-02-28",shown:"28 Feb 2027",title:"SEBI IT Resilience Index for market infrastructure",body:"SEBI",
- what:"SEBI published an IT Resilience Index for Market Infrastructure Institutions on 24 August 2026, to be operational by 28 February 2027. On 31 August a SEBI official told listed-company boards to treat material AI deployments as a board-level matter.",
- who:"Exchanges, clearing corporations, depositories and their technology vendors; boards of listed companies.",
- so:"Vendors to market infrastructure should expect resilience evidence in contracts. Listed companies should put AI deployments on the board agenda before it becomes a disclosure rule.",
- src:[["IAPP, 10 Sep 2026","https://iapp.org/news/a/notes-from-the-asia-pacific-region-ai-ambitions-dpdpa-compliance-and-new-digital-governance-frameworks"]]},
-{sec:"Data protection",st:"deadline",date:"2027-05-13",shown:"13 May 2027",title:"Full DPDP Act obligations apply",body:"MeitY · Data Protection Board",
- what:"Eighteen months after the Rules were notified on 13 November 2025, the substantive duties begin: notice, security safeguards, breach reporting, verifiable parental consent and cross-border transfer rules. Penalties run up to ₹250 crore per breach. MeitY confirmed on 14 August 2026 that the dates hold.",
- who:"Every business processing personal data of people in India, including foreign companies offering goods or services here.",
- so:"Treat 13 May 2027 as immovable. Children's data and breach reporting are the two workstreams most likely to be late.",
- src:[["Inhouse APAC, 27 Aug 2026","https://www.inhouseapac.com/insights/india-dpdpa-phased-rollout-consent-2026"],["IAPP, 10 Sep 2026","https://iapp.org/news/a/notes-from-the-asia-pacific-region-ai-ambitions-dpdpa-compliance-and-new-digital-governance-frameworks"]]},
-{sec:"AI governance",st:"watch",date:"2026-07-09",shown:"9 Jul 2026",title:"MeitY to begin drafting a dedicated AI law",body:"MeitY",
- what:"IT Secretary S. Krishnan said at a CII summit that MeitY will start stakeholder discussions and \"a process of drafting\" AI regulation. This reverses the earlier position that existing laws were enough. No draft and no timeline yet.",
- who:"Foundation model developers, generative AI platforms and large enterprise deployers.",
- so:"This is the open window. Positions on risk tiers, liability and model-developer duties carry most weight before a draft text exists.",
- src:[["Medianama, 9 Jul 2026","https://www.medianama.com/2026/07/223-meity-start-stakeholder-discussions-separate-law-ai-regulation-s-krishnan/"],["IAPP, 13 Aug 2026","https://iapp.org/news/a/notes-from-the-asia-pacific-region-india-weighs-ai-legislation"]]},
-{sec:"AI governance",st:"watch",date:"2026-08-11",shown:"11 Aug 2026",title:"Supreme Court asks three ministries to examine a deepfake redress mechanism",body:"Supreme Court of India",
- what:"The Court directed MeitY, Home Affairs and Law and Justice to examine a representation seeking a time-bound mechanism for non-consensual deepfakes, doxxing and threats. A week earlier the Bombay High Court ordered Meta and Google to remove deepfakes of a Union Minister and disclose uploader details.",
- who:"Social media and video platforms, generative image and voice tools.",
- so:"Courts are pushing the executive toward a faster victim-facing process. Expect this to feed into the AI law consultations.",
- src:[["Shardul Amarchand Mangaldas, Jul–Aug 2026","https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"]]},
-{sec:"Competition",st:"watch",date:"2026-08-10",shown:"10 Aug 2026",title:"Finance committee presses for the Digital Competition Bill",body:"Standing Committee on Finance · MCA",
- what:"The Committee's 37th report urged the government to finalise ex-ante rules for large digital firms and to bring virtual assistants and cloud services into scope. The Ministry of Corporate Affairs says a market study on thresholds and covered services comes first. No completion date is public.",
- who:"Large platforms across search, app stores, e-commerce, cloud and AI assistants; fast-growing Indian firms near the thresholds.",
- so:"The thresholds are the whole fight. Evidence submitted to the market study will shape who is designated more than later lobbying on the Bill.",
- src:[["Medianama, 17 Aug 2026","https://www.medianama.com/2026/08/223-parl-committee-finance-digital-competition-rules/"],["Medianama, 18 Aug 2026","https://www.medianama.com/2026/08/223-digital-competition-bill-market-study/"]]},
-{sec:"Fintech",st:"draft",date:"2026-08-18",shown:"18 Aug 2026",title:"GPU leasing proposed as a financial product in GIFT City",body:"IFSCA",
- what:"IFSCA proposed recognising operating leases of GPUs and connected data-centre equipment as a financial product in the IFSC. Comments closed on 28 August 2026.",
- who:"Equipment lessors, data-centre operators, AI companies that rent compute.",
- so:"If adopted, this lowers the capital cost of compute in India. Lessors should watch for the final regulation and whether cooling and power equipment is included.",
- src:[["TaxGuru, 19 Aug 2026","https://taxguru.in/finance/ifsca-proposes-gpu-equipment-leasing-financial-product.html"],["Shardul Amarchand Mangaldas, Jul–Aug 2026","https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"]]},
-{sec:"AI governance",st:"court",date:"2026-07-24",shown:"24 Jul 2026",title:"ANI v. OpenAI: interim injunction refused",body:"Delhi High Court",
- what:"Justice Amit Bansal held, at the interim stage, that training a language model on ANI's news content is prima facie fair dealing under Section 52 of the Copyright Act. The main suit goes to trial and the order can be appealed.",
- who:"AI developers training on Indian content; news publishers and other rights holders.",
- so:"A first signal, not settled law. Developers should not treat training as cleared; publishers should use technical opt-outs, which the Court weighed.",
- src:[["Legal 500, 2026","https://www.legal500.com/intelligence/india/intellectual-property/copy-right-ani-media-pvt-ltd-v-open-ai-opco-llc"]]},
-{sec:"AI governance",st:"court",date:"2026-08-13",shown:"Jul–Aug 2026",title:"Are generative AI chatbots \"intermediaries\"?",body:"Parliament · Calcutta High Court",
- what:"MPs raised the question in the Monsoon Session. In IndiaMart v. OpenAI the Calcutta High Court took the prima facie view that ChatGPT is an \"originator\" of content, not a passive intermediary, leaving the final answer to trial.",
- who:"Generative AI providers relying on safe harbour under Section 79 of the IT Act.",
- so:"Safe harbour for AI outputs is no longer a safe assumption. This is likely to be a core question in the AI law.",
- src:[["Shardul Amarchand Mangaldas, Jul–Aug 2026","https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"]]},
-{sec:"Electronics and infrastructure",st:"force",date:"2026-07-09",shown:"9 Jul 2026",title:"Gujarat data centre policy 2026–29",body:"Government of Gujarat",
- what:"Targets 7.5 GW of AI-ready capacity with a 20-year power tariff subsidy of ₹1 per unit, full stamp duty exemption and assistance capped at 75% of fixed capital investment. Requires 51% renewable energy.",
- who:"Hyperscalers, colocation providers, renewable developers; competing states.",
- so:"State incentives now stack on the central cloud tax holiday. Site selection should compare state packages, with the renewable requirement as the binding constraint.",
- src:[["Shardul Amarchand Mangaldas, Jul–Aug 2026","https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"]]},
-{sec:"AI governance",st:"draft",date:"2026-07-08",shown:"Jul–Aug 2026",title:"State AI policies: Tamil Nadu roadmap, Jharkhand draft",body:"State governments",
- what:"Tamil Nadu's 2026–27 roadmap gives citizens a right to know when AI influences a decision and to request human review. Jharkhand's draft policy (2026–31) earmarks ₹1,150 crore with capital and power subsidies.",
- who:"Vendors selling AI to state governments; companies choosing where to locate.",
- so:"States are writing citizen-facing AI duties ahead of the Centre. Public-sector vendors should expect explainability clauses in tenders.",
- src:[["Shardul Amarchand Mangaldas, Jul–Aug 2026","https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"]]},
-{sec:"Fintech",st:"draft",date:"2026-06-24",shown:"24 Jun 2026",title:"RBI draft guidance on model risk, covering AI",body:"Reserve Bank of India",
- what:"The draft treats AI and ML systems as models needing a board-approved framework, validation before deployment, stress and adversarial testing, human oversight and disclosure to customers interacting with AI. Comments closed on 24 July 2026. Final guidance is pending.",
- who:"Banks, NBFCs and other regulated entities; fintechs and AI vendors supplying them.",
- so:"Vendors will inherit these duties through contracts. Prepare validation documentation and explainability evidence now.",
- src:[["Business Standard, 24 Jun 2026","https://www.business-standard.com/finance/news/rbi-propose-norms-to-manage-ai-ml-related-risks-for-regulated-entities-126062401168_1.html"]]},
-{sec:"AI governance",st:"draft",date:"2026-06-03",shown:"3 Jun 2026",title:"Draft rules for AI in courts",body:"Supreme Court of India",
- what:"Draft Regulations for Use of AI in Courts, 2026 permit AI for scheduling, transcription, translation and research, and bar decisions made solely on AI output. Comments closed on 20 June 2026.",
- who:"Legal-tech vendors, law firms, tribunals and commissions.",
- so:"A procurement standard in the making. Vendors should design for human verification and no training on court data without approval.",
- src:[["Legal 500, 3 Jul 2026","https://www.legal500.com/intelligence/india/technology/supreme-court-publishes-draft-ai-regulations-for-use-of-artificial-intelligence-(ai)-in-courts-2026"]]},
-{sec:"Gaming",st:"force",date:"2026-05-01",shown:"1 May 2026",title:"Online Gaming Act and Rules in force",body:"MeitY · Online Gaming Authority",
- what:"Rules notified on 22 April 2026 brought the 2025 Act into operation from 1 May. Online money games are prohibited; e-sports must register with the Online Gaming Authority. The constitutional challenge, Head Digital Works v. Union of India, is pending before a three-judge Supreme Court bench.",
- who:"Real-money gaming operators, e-sports and social gaming companies, payment providers and advertisers serving them.",
- so:"Operate on the basis that the ban stands. Any business plan that depends on the Supreme Court outcome needs a dated fallback.",
- src:[["Medianama, Apr 2026","https://www.medianama.com/2026/04/223-online-gaming-rules-notified-may-1-major-changes/"],["Supreme Court Observer","https://www.scobserver.in/cases/challenge-to-the-promotion-and-regulation-of-online-gaming-act-2025/"]]},
-{sec:"AI governance",st:"force",date:"2026-04-17",shown:"Apr 2026",title:"AI Governance and Economic Group constituted",body:"MeitY",
- what:"An inter-ministerial apex body chaired by Minister Ashwini Vaishnaw, advised by a Technology and Policy Expert Committee. It is meant to align ministries on one national AI strategy.",
- who:"Any company dealing with more than one ministry on AI.",
- so:"This is where cross-ministry AI questions now land. Map engagement to the Group and its expert committee, not only to MeitY.",
- src:[["KNN India, 17 Apr 2026","https://knnindia.co.in/news/newsdetails/sectors/meity-sets-up-ai-governance-and-economic-group-to-drive-indias-ai-strategy"]]},
-{sec:"Platforms",st:"force",date:"2026-02-20",shown:"20 Feb 2026",title:"IT Rules amendment on AI-generated content",body:"MeitY",
- what:"Notified on 10 February 2026. Synthetic audio-visual content must be prominently labelled with embedded metadata. Takedown on a court or government order falls from 36 hours to 3. Large platforms must collect user declarations and verify them.",
- who:"All intermediaries; significant social media intermediaries with 5 million or more Indian users; generative media tools.",
- so:"The three-hour window needs round-the-clock India staffing. Missing it puts safe harbour at risk.",
- src:[["Freshfields, 20 Feb 2026","https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/india-targets-deepfakes-and-ai-generated-content-key-changes-under-meitys-2026-102mjwn"]]},
-{sec:"Electronics and infrastructure",st:"force",date:"2026-02-01",shown:"Feb 2026",title:"Budget 2026–27: chips, components and a cloud tax holiday",body:"Ministry of Finance · MeitY",
- what:"India Semiconductor Mission 2.0 launched with ₹1,000 crore for the year. The electronics components scheme outlay rose to ₹40,000 crore. Foreign companies serving global customers from Indian data centres get a tax holiday until 2047, with a 15% safe harbour for related-party data-centre services.",
- who:"Hyperscalers, chip equipment and materials suppliers, component manufacturers.",
- so:"The tax holiday requires Indian customers to be served through an Indian reseller. Structure matters more than the headline.",
- src:[["Press Information Bureau","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221522&reg=3&lang=1"]]},
-{sec:"AI governance",st:"draft",date:"2025-12-09",shown:"Dec 2025",title:"Copyright and AI training: mandatory licence proposal",body:"DPIIT",
- what:"Part 1 of the working paper proposes a mandatory blanket licence for training on lawfully accessed works, with royalties set by a government committee and collected by a new body. Comments closed on 6 February 2026. Part 2, on AI outputs, is awaited before any Bill.",
- who:"AI developers, publishers, music and film rights holders.",
- so:"The July ruling in ANI v. OpenAI cuts the other way. Watch whether DPIIT holds its line in Part 2.",
- src:[["DPIIT working paper","https://www.dpiit.gov.in/static/uploads/2025/12/ff266bbeed10c48e3479c941484f3525.pdf"],["Intepat, 13 May 2026","https://www.intepat.com/blog/ai-training-copyright-india-dpiit-hybrid-model"]]},
-{sec:"AI governance",st:"force",date:"2025-11-04",shown:"2025–26",title:"IndiaAI Safety Institute",body:"MeitY · IndiaAI Mission",
- what:"Set up under the IndiaAI Mission as one of the three institutions named in the governance guidelines. The author's 2025 case study for the ITU and Oxford Martin School found it designed as a virtual hub-and-spoke body under the Safe and Trusted AI pillar, with no separately earmarked budget and no published organisational structure at that time.",
- who:"AI developers seeking evaluation or certification; academic and startup partners building testing tools.",
- so:"Voluntary standards on watermarking, bias testing and stress testing are likely to originate here. Check whether budget, structure and project selection criteria have since been published before relying on its outputs.",
- src:[["IAPP, 13 Aug 2026","https://iapp.org/news/a/notes-from-the-asia-pacific-region-india-weighs-ai-legislation"],["Press Information Bureau","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228315&reg=3&lang=2"]]},
-{sec:"AI governance",st:"force",date:"2025-11-05",shown:"Nov 2025",title:"India AI Governance Guidelines",body:"MeitY",
- what:"A voluntary, principle-based framework: seven sutras and six pillars, with existing laws applying to AI harms. It proposed the governance group, expert committee and AI Safety Institute that have since been set up.",
- who:"All AI developers and deployers in India.",
- so:"Still the baseline until a law arrives. Voluntary commitments made now will be read as the starting point for binding duties.",
- src:[["Press Information Bureau","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228315&reg=3&lang=2"],["Impact Lab policy radar","https://impactlabglobal.com/policy-radar/instrument/india-ai-governance-guidelines"]]}
-];
-const sectors=[...new Set(D.map(d=>d.sec))];
-let fs="All",ft="All";
-const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const day=s=>new Date(s+"T00:00:00");
+const fmt=d=>d.getDate()+" "+MON[d.getMonth()]+" "+d.getFullYear();
+const todayStr=(()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")})();
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
+
+let D=[],fs="All",ft="All";
+
+function effStatus(e){return (e.status==="deadline"&&e.due&&e.due<todayStr)?"force":e.status}
+function upcoming(e){return e.due&&e.due>=todayStr}
+function order(a,b){const ua=upcoming(a),ub=upcoming(b);if(ua!==ub)return ua?-1:1;if(ua)return a.due<b.due?-1:1;return a.date<b.date?1:-1}
+
+function untilText(s){const n=Math.ceil((day(s)-day(todayStr))/864e5);return n>1?"in "+n+" days":n===1?"tomorrow":"today"}
+
+function renderDeadlines(){
+  const dl=D.filter(upcoming).sort((a,b)=>a.due<b.due?-1:1);
+  const track=document.getElementById("track"),list=document.getElementById("dl-list");
+  if(!dl.length){track.hidden=true;list.innerHTML='<li>No fixed dates ahead.</li>';return}
+  const t0=day(todayStr);const start=new Date(t0.getFullYear(),t0.getMonth(),1);
+  const last=day(dl[dl.length-1].due);const end=new Date(last.getFullYear(),last.getMonth()+1,1);
+  const span=end-start;const pos=d=>(d-start)/span*100;
+  let h='<div class="line"></div>';
+  const months=Math.round(span/2629746e3);const step=months>9?2:1;
+  for(let i=0,d=new Date(start);d<=end;i++,d=new Date(start.getFullYear(),start.getMonth()+i,1)){
+    const lab=(i%step===0&&d<end)?(i===0||d.getMonth()===0?MON[d.getMonth()]+" "+d.getFullYear():MON[d.getMonth()]):"";
+    h+=`<div class="tick" style="left:${pos(d).toFixed(2)}%">${lab?`<span>${lab}</span>`:""}</div>`;
+  }
+  h+=`<div class="today" style="left:${pos(t0).toFixed(2)}%"><span>Today</span></div>`;
+  let lastPos=[-100,-100];
+  dl.forEach(e=>{
+    const p=pos(day(e.due));h+=`<div class="mark" style="left:${p.toFixed(2)}%"></div>`;
+    let row=(p-lastPos[0]>24)?0:(p-lastPos[1]>24?1:0);lastPos[row]=p;
+    const cls=p<12?"":p>84?"r":"c";const left=cls==="r"?100:p;
+    h+=`<div class="mlabel ${cls}" style="left:${left}%;top:${42+row*58}px"><b>${fmt(day(e.due))}</b>${esc(e.due_label||e.title)} <i>· ${untilText(e.due)}</i></div>`;
+  });
+  track.innerHTML=h;track.style.height=(dl.length>1&&lastPos[1]>-100?176:118)+"px";
+  list.innerHTML=dl.map(e=>`<li><b>${fmt(day(e.due))}</b>${esc(e.due_label||e.title)} <i>· ${untilText(e.due)}</i></li>`).join("");
+}
+
 function chips(el,vals,cur,set){
   ["All",...vals].forEach(v=>{const b=document.createElement("button");b.className="chip";b.type="button";
-    b.textContent=S[v]||v;b.setAttribute("aria-pressed",v===cur);b.onclick=()=>{set(v);[...el.querySelectorAll(".chip")].forEach(c=>c.setAttribute("aria-pressed",c===b));render()};el.appendChild(b)});
+    b.textContent=S[v]||v;b.setAttribute("aria-pressed",v===cur);
+    b.onclick=()=>{set(v);[...el.querySelectorAll(".chip")].forEach(c=>c.setAttribute("aria-pressed",c===b));render()};el.appendChild(b)});
 }
-function order(a,b){const da=a.st==="deadline",db=b.st==="deadline";if(da!==db)return da?-1:1;if(da)return a.date<b.date?-1:1;return a.date<b.date?1:-1}
-function render(){
-  const rows=D.filter(d=>(fs==="All"||d.sec===fs)&&(ft==="All"||d.st===ft)).sort(order);
-  document.getElementById("count").textContent=rows.length+" of "+D.length+" entries";
-  document.getElementById("reg").innerHTML=rows.length?rows.map(d=>`<article class="row">
-    <div class="meta"><span class="pill ${d.st}">${S[d.st]}</span><span class="date">${d.shown}</span><span class="sector">${d.sec}</span></div>
-    <div class="main"><h3>${esc(d.title)}</h3><p class="body">${esc(d.body)}</p><p class="what">${esc(d.what)}</p>
-      <p class="src">Source: ${d.src.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(" · ")}</p></div>
-    <dl class="side"><div><dt>Who is affected</dt><dd>${esc(d.who)}</dd></div><div class="sowhat"><dt>What to do</dt><dd>${esc(d.so)}</dd></div></dl>
-  </article>`).join(""):'<p class="empty">No entries match these filters.</p>';
-}
-chips(document.getElementById("f-sector"),sectors,fs,v=>fs=v);
-chips(document.getElementById("f-status"),Object.keys(S),ft,v=>ft=v);
-render();
-document.querySelectorAll("[data-until]").forEach(el=>{const n=Math.ceil((new Date(el.dataset.until+"T00:00:00+05:30")-Date.now())/864e5);
-  el.textContent=n>1?"· in "+n+" days":n===1?"· tomorrow":n===0?"· today":"· passed"});
-</script>
 
+function render(){
+  const rows=D.filter(d=>(fs==="All"||d.sector===fs)&&(ft==="All"||effStatus(d)===ft)).sort(order);
+  document.getElementById("count").textContent=rows.length+" of "+D.length+" entries";
+  document.getElementById("reg").innerHTML=rows.length?rows.map(d=>{const st=effStatus(d);
+    const upd=d.updated&&(day(todayStr)-day(d.updated))/864e5<=30?`<span class="updated">Updated ${fmt(day(d.updated)).replace(/ \d{4}$/,"")}</span>`:"";
+    return `<article class="row" id="${esc(d.id)}">
+    <div class="meta"><span class="pill ${st}">${S[st]||esc(st)}</span><span class="date">${esc(d.shown)}</span><span class="sector">${esc(d.sector)}</span>${upd}</div>
+    <div class="main"><h3>${esc(d.title)}</h3><p class="body">${esc(d.body)}</p><p class="what">${esc(d.what)}</p>
+      <p class="src">Source: ${(d.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(" · ")}</p></div>
+    <dl class="side"><div><dt>Who is affected</dt><dd>${esc(d.who)}</dd></div><div class="sowhat"><dt>What to do</dt><dd>${esc(d.so_what)}</dd></div></dl>
+  </article>`}).join(""):'<p class="empty">No entries match these filters.</p>';
+}
+
+function renderFeed(f){
+  const items=(f&&f.items)||[];if(!items.length)return;
+  const sec=document.getElementById("feed-section"),ul=document.getElementById("feed"),btn=document.getElementById("feed-more");
+  if(f.updated)document.getElementById("feed-sub").textContent="Collected automatically from official and press feeds; last run "+fmt(day(f.updated.slice(0,10)))+". Not yet analysed; significant items move into the register after review.";
+  const N=8;let open=false;
+  const draw=()=>{ul.innerHTML=items.slice(0,open?items.length:N).map(i=>`<li><span class="fd">${i.date?fmt(day(i.date)):""}</span><span><a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener">${esc(i.title)}</a><span class="fs">${esc(i.source)}</span></span></li>`).join("");
+    btn.hidden=items.length<=N;btn.textContent=open?"Show fewer":"Show all "+items.length+" headlines"};
+  btn.onclick=()=>{open=!open;draw()};draw();sec.hidden=false;
+}
+
+async function load(){
+  try{
+    const r=await fetch("data/entries.json",{cache:"no-cache"});const data=await r.json();D=data.entries||[];
+    document.getElementById("asof").textContent="Register of open files · as of "+fmt(day(data.as_of));
+    document.getElementById("lede").textContent=D.length+" live developments in Indian AI, data, platform, fintech, gaming and electronics policy, each with who it affects and what a company operating in India should do about it.";
+    if(data.pending&&data.pending.length){const p=data.pending;document.getElementById("pending").innerHTML="<strong>Pending with no date:</strong> "+esc(p.length>1?p.slice(0,-1).join(", ")+" and "+p[p.length-1]:p[0])+"."}
+    chips(document.getElementById("f-sector"),[...new Set(D.map(d=>d.sector))],fs,v=>fs=v);
+    chips(document.getElementById("f-status"),Object.keys(S),ft,v=>ft=v);
+    renderDeadlines();render();
+  }catch(e){document.getElementById("reg").innerHTML='<p class="empty">The register could not load. Refresh the page to try again.</p>'}
+  try{const r=await fetch("data/feed.json",{cache:"no-cache"});if(r.ok)renderFeed(await r.json())}catch(e){}
+}
+load();
+</script>
 </body>
 </html>

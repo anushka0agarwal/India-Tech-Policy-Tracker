@@ -1,0 +1,21 @@
+{
+  "keep_days": 30,
+  "max_items": 60,
+  "keywords": [
+    "AI", "artificial intelligence", "MeitY", "data protection", "DPDP", "Data Protection Board",
+    "IT Rules", "intermediar", "deepfake", "synthetic", "algorithm", "online gaming", "fintech",
+    "model risk", "digital lending", "UPI", "cyber", "semiconductor", "electronics", "data centre",
+    "data center", "cloud", "GPU", "Digital Competition", "CCI", "platform", "telecom", "TRAI",
+    "copyright", "IndiaAI", "digital public infrastructure", "DPI"
+  ],
+  "feeds": [
+    {"name": "Google News: MeitY and IT Rules", "url": "https://news.google.com/rss/search?q=MeitY+OR+%22IT+Rules%22+OR+%22Data+Protection+Board%22+when:7d&hl=en-IN&gl=IN&ceid=IN:en", "filter": false},
+    {"name": "Google News: India AI regulation", "url": "https://news.google.com/rss/search?q=India+%22AI+regulation%22+OR+%22AI+governance%22+OR+IndiaAI+when:7d&hl=en-IN&gl=IN&ceid=IN:en", "filter": false},
+    {"name": "Google News: RBI and SEBI on AI and fintech", "url": "https://news.google.com/rss/search?q=(RBI+OR+SEBI+OR+IFSCA)+(AI+OR+fintech+OR+%22model+risk%22+OR+cyber)+when:7d&hl=en-IN&gl=IN&ceid=IN:en", "filter": true},
+    {"name": "Google News: competition, gaming, chips", "url": "https://news.google.com/rss/search?q=%22Digital+Competition+Bill%22+OR+%22online+gaming+act%22+OR+%22India+Semiconductor+Mission%22+when:7d&hl=en-IN&gl=IN&ceid=IN:en", "filter": false},
+    {"name": "Medianama", "url": "https://www.medianama.com/feed/", "filter": true},
+    {"name": "RBI press releases", "url": "https://www.rbi.org.in/pressreleases_rss.xml", "filter": true},
+    {"name": "SEBI", "url": "https://www.sebi.gov.in/sebirss.xml", "filter": true},
+    {"name": "PIB", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "filter": true}
+  ]
+}

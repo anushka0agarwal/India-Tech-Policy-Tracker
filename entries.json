@@ -1,0 +1,508 @@
+{
+  "title": "India Tech Policy Tracker",
+  "author": "Kanksshi Agarwal",
+  "as_of": "2026-12-06",
+  "pending": [
+    "MeitY's AI regulation consultation paper",
+    "the Digital Competition Bill",
+    "Part 2 of the copyright working paper",
+    "the Supreme Court ruling on the Online Gaming Act",
+    "the Division Bench ruling in ANI v. OpenAI"
+  ],
+  "entries": [
+    {
+      "id": "consent-managers",
+      "sector": "Data protection",
+      "status": "force",
+      "date": "2026-11-13",
+      "shown": "13 Nov 2026",
+      "title": "Consent Manager registration is open",
+      "body": "MeitY · Data Protection Board",
+      "what": "Rule 4 of the DPDP Rules took effect on 13 November 2026, one year after the Rules were notified. Applications go to the Data Protection Board through its portal, dpbi.gov.in. Applicants must be incorporated in India with net worth of at least ₹2 crore.",
+      "who": "Consumer platforms, banks, insurers, health and ad-tech firms that collect consent at scale; would-be Consent Managers.",
+      "so_what": "Pick a Consent Manager to integrate with, or decide to build in-house, now. Integration has to be live before full obligations apply on 13 May 2027.",
+      "sources": [
+        {
+          "label": "TaxByKK, Nov 2026",
+          "url": "https://taxbykk.com/news/meity/2026-11/dpdp-consent-manager-registration-framework/"
+        },
+        {
+          "label": "Corpseed, Nov 2026",
+          "url": "https://www.corpseed.com/law-update/dpdp-consent-manager-rules-take-effect-13-november-2026"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "winter-session-2026",
+      "sector": "Competition",
+      "status": "watch",
+      "date": "2026-12-21",
+      "shown": "21–30 Dec 2026",
+      "due": "2026-12-21",
+      "due_label": "Parliament's Winter Session opens",
+      "title": "A seven-day Winter Session of Parliament",
+      "body": "Parliament of India",
+      "what": "Both Houses sit from 21 to 30 December 2026, which leaves seven working days after the Christmas holiday and the weekend. Reported business includes the FCRA Amendment Bill and supplementary demands for grants.",
+      "who": "Companies waiting on the Digital Competition Bill or AI legislation.",
+      "so_what": "There is little time for new technology law this session. Watch written answers and committee reports instead; they often reveal ministry timelines.",
+      "sources": [
+        {
+          "label": "Zee Business, 5 Dec 2026",
+          "url": "https://www.zeebiz.com/india/news-parliament-winter-session-2026-to-be-held-from-december-21-to-30-406506"
+        },
+        {
+          "label": "Dainik Jagran English, Dec 2026",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/parliament-winter-session-2026-dates-agenda-and-7-working-days/article-48942"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "sector": "Fintech",
+      "status": "deadline",
+      "date": "2027-02-28",
+      "shown": "28 Feb 2027",
+      "title": "SEBI IT Resilience Index for market infrastructure",
+      "body": "SEBI",
+      "what": "SEBI published an IT Resilience Index for Market Infrastructure Institutions on 24 August 2026, to be operational by 28 February 2027. On 31 August a SEBI official told listed-company boards to treat material AI deployments as a board-level matter.",
+      "who": "Exchanges, clearing corporations, depositories and their technology vendors; boards of listed companies.",
+      "so_what": "Vendors to market infrastructure should expect resilience evidence in contracts. Listed companies should put AI deployments on the board agenda before it becomes a disclosure rule.",
+      "sources": [
+        {
+          "label": "IAPP, 10 Sep 2026",
+          "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-ai-ambitions-dpdpa-compliance-and-new-digital-governance-frameworks"
+        }
+      ],
+      "id": "sebi-itri",
+      "due": "2027-02-28",
+      "due_label": "SEBI IT Resilience Index operational"
+    },
+    {
+      "sector": "Data protection",
+      "status": "deadline",
+      "date": "2027-05-13",
+      "shown": "13 May 2027",
+      "title": "Full DPDP Act obligations apply",
+      "body": "MeitY · Data Protection Board",
+      "what": "Eighteen months after the Rules were notified on 13 November 2025, the substantive duties begin: notice, security safeguards, breach reporting, verifiable parental consent and cross-border transfer rules. Penalties run up to ₹250 crore per breach. MeitY confirmed on 14 August 2026 that the dates hold.",
+      "who": "Every business processing personal data of people in India, including foreign companies offering goods or services here.",
+      "so_what": "Treat 13 May 2027 as immovable. Children's data and breach reporting are the two workstreams most likely to be late.",
+      "sources": [
+        {
+          "label": "Inhouse APAC, 27 Aug 2026",
+          "url": "https://www.inhouseapac.com/insights/india-dpdpa-phased-rollout-consent-2026"
+        },
+        {
+          "label": "IAPP, 10 Sep 2026",
+          "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-ai-ambitions-dpdpa-compliance-and-new-digital-governance-frameworks"
+        }
+      ],
+      "id": "dpdp-full",
+      "due": "2027-05-13",
+      "due_label": "Full data protection obligations apply"
+    },
+    {
+      "id": "it-rules-4-4-challenge",
+      "sector": "Platforms",
+      "status": "court",
+      "date": "2026-11-25",
+      "shown": "25 Nov 2026",
+      "due": "2027-01-18",
+      "due_label": "Delhi HC hearing on automated takedowns",
+      "title": "Challenge to automated takedowns and MeitY's October advisories",
+      "body": "Delhi High Court · MeitY · Meta",
+      "what": "The Indian Youth Congress's social media head asked the Delhi High Court to strike down Rule 4(4) of the IT Rules, which since February requires large platforms to use automated tools to block content identical to material already removed. The petition also seeks to quash MeitY's advisory of 8 October to all social media platforms, on labelling misleading content and prioritising government complaints, and its 10 October advisory to Meta on recommendation systems. Meta opposed the plea on 3 December; the case is adjourned to 18 January 2027.",
+      "who": "Significant social media intermediaries; political campaigns, publishers and advertisers on those platforms.",
+      "so_what": "Automated filtering and advisory-driven moderation are now being tested in court. Platforms should document how each removal is decided and reviewed, since the notice-and-reasons duty in Rule 4(8) is part of the challenge.",
+      "sources": [
+        {
+          "label": "Tech Policy Press, 4 Dec 2026",
+          "url": "https://www.techpolicy.press/indias-opposition-party-takes-metas-automated-takedowns-to-court/"
+        },
+        {
+          "label": "Medianama, Oct 2026",
+          "url": "https://www.medianama.com/2026/10/223-meity-labelling-social-media-synthetic-content/"
+        },
+        {
+          "label": "ThePrint, Oct 2026",
+          "url": "https://theprint.in/tech/in-advisory-to-meta-on-10-oct-meity-asked-it-to-flag-misleading-claims-over-imposition-of-emergency/3076015/"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "ai-regulation-consultation",
+      "sector": "AI governance",
+      "status": "draft",
+      "date": "2026-12-05",
+      "shown": "Oct–Dec 2026",
+      "title": "MeitY's AI regulation consultation paper",
+      "body": "MeitY",
+      "what": "MeitY first signalled a dedicated AI law in July. On 8 October Minister Ashwini Vaishnaw said it would publish a safety-focused consultation paper within a month; it has not yet been released. Reports in early December say the draft is in final internal review and may ask whether foreign AI firms should appoint a local representative, whether authorities need near-real-time access to AI systems and logs, and whether highly capable models need safety evaluations before release in India.",
+      "who": "Foundation model developers, generative AI platforms and large enterprise deployers, foreign firms above all.",
+      "so_what": "The comment window opens on publication. Prepare positions now on local representation, regulator access and pre-release evaluations, the proposals that would cost foreign developers most.",
+      "sources": [
+        {
+          "label": "Medianama, 8 Oct 2026",
+          "url": "https://www.medianama.com/2026/10/223-meity-consultation-paper-ai-regulation/"
+        },
+        {
+          "label": "Indian Television, 25 Nov 2026",
+          "url": "https://indiantelevision.com/technology/meity-nears-completion-of-ai-consultation-paper/"
+        },
+        {
+          "label": "Inside AI, 5 Dec 2026",
+          "url": "https://insideai.news/news/ai-policy-and-regulation/india-ai-regulation-foreign-firms/16625/"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "rbi-model-risk",
+      "sector": "Fintech",
+      "status": "force",
+      "date": "2026-12-03",
+      "shown": "3 Dec 2026",
+      "title": "RBI final guidance on model risk, covering AI",
+      "body": "Reserve Bank of India",
+      "what": "Issued on 3 December 2026 after the June draft and consultation. It sets regulatory expectations for every model a regulated entity uses, including third-party and AI models, with separate safeguards for generative and agentic AI. Foreign banks may rely on group-wide model risk systems if these are equivalent to or stricter than the guidance.",
+      "who": "Banks, NBFCs and other regulated entities; fintechs and AI vendors supplying them.",
+      "so_what": "Map every AI model to a board-approved policy now. Vendors should expect contract requests for validation evidence and explanations of model behaviour.",
+      "sources": [
+        {
+          "label": "RBI press release, 3 Dec 2026",
+          "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113"
+        },
+        {
+          "label": "Business Upturn, Dec 2026",
+          "url": "https://businessupturn.com/nation/rbi-allows-foreign-banks-to-use-global-risk-models-introduces-stricter-ai-safeguards/"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "ifsca-gpu-leasing",
+      "sector": "Fintech",
+      "status": "force",
+      "date": "2026-10-22",
+      "shown": "22 Oct 2026",
+      "title": "GPU leasing is now a financial product in GIFT City",
+      "body": "IFSCA",
+      "what": "IFSCA notified GPUs and connected data-centre equipment as eligible for operating leases, including hybrids of operating and financial leases, on 22 October 2026. This completed the consultation it opened in August. A circular on the framework followed on 6 November.",
+      "who": "Equipment lessors, data-centre operators, AI companies that rent compute.",
+      "so_what": "GPU leases can now be structured through GIFT IFSC. Compare the financing and tax cost against buying outright before committing to new capacity.",
+      "sources": [
+        {
+          "label": "Corporate Law Updates, Nov 2026",
+          "url": "https://www.corplawupdates.in/updates/ifsca-gpu-data-centre-equipment-leasing-gift-ifsc"
+        },
+        {
+          "label": "TeamLease RegTech, 7 Nov 2026",
+          "url": "https://teamleaseregtech.com/updates/article/61145/ifsca-issued-a-circular-regarding-leasing-of-gpus-and-connected-data-c/"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "ani-v-openai",
+      "sector": "AI governance",
+      "status": "court",
+      "date": "2026-09-15",
+      "shown": "Jul–Dec 2026",
+      "title": "ANI v. OpenAI: appeal before a Division Bench",
+      "body": "Delhi High Court",
+      "what": "In July Justice Amit Bansal refused ANI an interim injunction, holding at that stage that training a language model on ANI's news content was prima facie fair dealing under Section 52 of the Copyright Act. ANI appealed. A Division Bench issued notice to OpenAI on 15 September and listed the appeal for December.",
+      "who": "AI developers training on Indian content; news publishers and other rights holders.",
+      "so_what": "The only Indian ruling on AI training is now under appeal. Developers should not treat training as cleared; publishers should keep technical opt-outs in place.",
+      "sources": [
+        {
+          "label": "AI Lawsuit Tracker, Nov 2026",
+          "url": "https://ailawsuittracker.com/international-ai-lawsuits/india/"
+        },
+        {
+          "label": "Adgully, Sep 2026",
+          "url": "https://www.adgully.com/post/20582/delhi-high-court-issues-notice-to-openai-on-anis-appeal-over-ai-copyright-dispute"
+        },
+        {
+          "label": "Legal 500, 2026",
+          "url": "https://www.legal500.com/intelligence/india/intellectual-property/copy-right-ani-media-pvt-ltd-v-open-ai-opco-llc"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "sector": "AI governance",
+      "status": "watch",
+      "date": "2026-08-11",
+      "shown": "11 Aug 2026",
+      "title": "Supreme Court asks three ministries to examine a deepfake redress mechanism",
+      "body": "Supreme Court of India",
+      "what": "The Court directed MeitY, Home Affairs and Law and Justice to examine a representation seeking a time-bound mechanism for non-consensual deepfakes, doxxing and threats. A week earlier the Bombay High Court ordered Meta and Google to remove deepfakes of a Union Minister and disclose uploader details.",
+      "who": "Social media and video platforms, generative image and voice tools.",
+      "so_what": "Courts are pushing the executive toward a faster victim-facing process. Expect this to feed into the AI law consultations.",
+      "sources": [
+        {
+          "label": "Shardul Amarchand Mangaldas, Jul–Aug 2026",
+          "url": "https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"
+        }
+      ],
+      "id": "supreme-court-asks-three-ministries-to-examine-a"
+    },
+    {
+      "sector": "Competition",
+      "status": "watch",
+      "date": "2026-08-10",
+      "shown": "10 Aug 2026",
+      "title": "Finance committee presses for the Digital Competition Bill",
+      "body": "Standing Committee on Finance · MCA",
+      "what": "The Committee's 37th report urged the government to finalise ex-ante rules for large digital firms and to bring virtual assistants and cloud services into scope. The Ministry of Corporate Affairs says a market study on thresholds and covered services comes first. No completion date is public.",
+      "who": "Large platforms across search, app stores, e-commerce, cloud and AI assistants; fast-growing Indian firms near the thresholds.",
+      "so_what": "The thresholds are the whole fight. Evidence submitted to the market study will shape who is designated more than later lobbying on the Bill.",
+      "sources": [
+        {
+          "label": "Medianama, 17 Aug 2026",
+          "url": "https://www.medianama.com/2026/08/223-parl-committee-finance-digital-competition-rules/"
+        },
+        {
+          "label": "Medianama, 18 Aug 2026",
+          "url": "https://www.medianama.com/2026/08/223-digital-competition-bill-market-study/"
+        }
+      ],
+      "id": "finance-committee-presses-for-the-digital-compet"
+    },
+    {
+      "sector": "AI governance",
+      "status": "court",
+      "date": "2026-08-13",
+      "shown": "Jul–Aug 2026",
+      "title": "Are generative AI chatbots \"intermediaries\"?",
+      "body": "Parliament · Calcutta High Court",
+      "what": "MPs raised the question in the Monsoon Session. In IndiaMart v. OpenAI the Calcutta High Court took the prima facie view that ChatGPT is an \"originator\" of content, not a passive intermediary, leaving the final answer to trial.",
+      "who": "Generative AI providers relying on safe harbour under Section 79 of the IT Act.",
+      "so_what": "Safe harbour for AI outputs is no longer a safe assumption. This is likely to be a core question in the AI law.",
+      "sources": [
+        {
+          "label": "Shardul Amarchand Mangaldas, Jul–Aug 2026",
+          "url": "https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"
+        }
+      ],
+      "id": "are-generative-ai-chatbots-intermediaries"
+    },
+    {
+      "sector": "Electronics and infrastructure",
+      "status": "force",
+      "date": "2026-07-09",
+      "shown": "9 Jul 2026",
+      "title": "Gujarat data centre policy 2026–29",
+      "body": "Government of Gujarat",
+      "what": "Targets 7.5 GW of AI-ready capacity with a 20-year power tariff subsidy of ₹1 per unit, full stamp duty exemption and assistance capped at 75% of fixed capital investment. Requires 51% renewable energy.",
+      "who": "Hyperscalers, colocation providers, renewable developers; competing states.",
+      "so_what": "State incentives now stack on the central cloud tax holiday. Site selection should compare state packages, with the renewable requirement as the binding constraint.",
+      "sources": [
+        {
+          "label": "Shardul Amarchand Mangaldas, Jul–Aug 2026",
+          "url": "https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"
+        }
+      ],
+      "id": "gujarat-data-centre-policy-2026-29"
+    },
+    {
+      "sector": "AI governance",
+      "status": "draft",
+      "date": "2026-07-08",
+      "shown": "Jul–Aug 2026",
+      "title": "State AI policies: Tamil Nadu roadmap, Jharkhand draft",
+      "body": "State governments",
+      "what": "Tamil Nadu's 2026–27 roadmap gives citizens a right to know when AI influences a decision and to request human review. Jharkhand's draft policy (2026–31) earmarks ₹1,150 crore with capital and power subsidies.",
+      "who": "Vendors selling AI to state governments; companies choosing where to locate.",
+      "so_what": "States are writing citizen-facing AI duties ahead of the Centre. Public-sector vendors should expect explainability clauses in tenders.",
+      "sources": [
+        {
+          "label": "Shardul Amarchand Mangaldas, Jul–Aug 2026",
+          "url": "https://www.amsshardul.com/wp-content/uploads/2026/09/Newsletter-AIET-July-August.pdf"
+        }
+      ],
+      "id": "state-ai-policies-tamil-nadu-roadmap-jharkhand-d"
+    },
+    {
+      "sector": "AI governance",
+      "status": "draft",
+      "date": "2026-06-03",
+      "shown": "3 Jun 2026",
+      "title": "Draft rules for AI in courts",
+      "body": "Supreme Court of India",
+      "what": "Draft Regulations for Use of AI in Courts, 2026 permit AI for scheduling, transcription, translation and research, and bar decisions made solely on AI output. Comments closed on 20 June 2026.",
+      "who": "Legal-tech vendors, law firms, tribunals and commissions.",
+      "so_what": "A procurement standard in the making. Vendors should design for human verification and no training on court data without approval.",
+      "sources": [
+        {
+          "label": "Legal 500, 3 Jul 2026",
+          "url": "https://www.legal500.com/intelligence/india/technology/supreme-court-publishes-draft-ai-regulations-for-use-of-artificial-intelligence-(ai)-in-courts-2026"
+        }
+      ],
+      "id": "draft-rules-for-ai-in-courts"
+    },
+    {
+      "sector": "Gaming",
+      "status": "force",
+      "date": "2026-05-01",
+      "shown": "1 May 2026",
+      "title": "Online Gaming Act and Rules in force",
+      "body": "MeitY · Online Gaming Authority",
+      "what": "Rules notified on 22 April 2026 brought the 2025 Act into operation from 1 May. Online money games are prohibited; e-sports must register with the Online Gaming Authority. The constitutional challenge, Head Digital Works v. Union of India, is pending before a three-judge bench. After Head Digital Works sought an urgent hearing on 19 November, it was listed for 2 December before a bench led by Chief Justice Surya Kant. No ruling has been reported.",
+      "who": "Real-money gaming operators, e-sports and social gaming companies, payment providers and advertisers serving them.",
+      "so_what": "Operate on the basis that the ban stands. Any business plan that depends on the Supreme Court outcome needs a dated fallback.",
+      "sources": [
+        {
+          "label": "Medianama, Apr 2026",
+          "url": "https://www.medianama.com/2026/04/223-online-gaming-rules-notified-may-1-major-changes/"
+        },
+        {
+          "label": "Supreme Court Observer",
+          "url": "https://www.scobserver.in/cases/challenge-to-the-promotion-and-regulation-of-online-gaming-act-2025/"
+        },
+        {
+          "label": "Global Gaming Insider, Nov 2026",
+          "url": "https://globalgaminginsider.com/news/8758/indias-top-court-sets-2-december-hearing-on-a23-ban-challenge"
+        }
+      ],
+      "id": "online-gaming-act",
+      "updated": "2026-12-06"
+    },
+    {
+      "sector": "AI governance",
+      "status": "force",
+      "date": "2026-04-17",
+      "shown": "Apr 2026",
+      "title": "AI Governance and Economic Group constituted",
+      "body": "MeitY",
+      "what": "An inter-ministerial apex body chaired by Minister Ashwini Vaishnaw, advised by a Technology and Policy Expert Committee. It is meant to align ministries on one national AI strategy.",
+      "who": "Any company dealing with more than one ministry on AI.",
+      "so_what": "This is where cross-ministry AI questions now land. Map engagement to the Group and its expert committee, not only to MeitY.",
+      "sources": [
+        {
+          "label": "KNN India, 17 Apr 2026",
+          "url": "https://knnindia.co.in/news/newsdetails/sectors/meity-sets-up-ai-governance-and-economic-group-to-drive-indias-ai-strategy"
+        }
+      ],
+      "id": "ai-governance-and-economic-group-constituted"
+    },
+    {
+      "sector": "Platforms",
+      "status": "force",
+      "date": "2026-02-20",
+      "shown": "20 Feb 2026",
+      "title": "IT Rules amendment on AI-generated content",
+      "body": "MeitY",
+      "what": "Notified on 10 February 2026. Synthetic audio-visual content must be prominently labelled with embedded metadata. Takedown on a court or government order falls from 36 hours to 3. Large platforms must collect user declarations and verify them.",
+      "who": "All intermediaries; significant social media intermediaries with 5 million or more Indian users; generative media tools.",
+      "so_what": "The three-hour window needs round-the-clock India staffing. Missing it puts safe harbour at risk.",
+      "sources": [
+        {
+          "label": "Freshfields, 20 Feb 2026",
+          "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/india-targets-deepfakes-and-ai-generated-content-key-changes-under-meitys-2026-102mjwn"
+        }
+      ],
+      "id": "it-rules-amendment-on-ai-generated-content"
+    },
+    {
+      "sector": "Electronics and infrastructure",
+      "status": "force",
+      "date": "2026-02-01",
+      "shown": "Feb 2026",
+      "title": "Budget 2026–27: chips, components and a cloud tax holiday",
+      "body": "Ministry of Finance · MeitY",
+      "what": "India Semiconductor Mission 2.0 launched with ₹1,000 crore for the year. The electronics components scheme outlay rose to ₹40,000 crore. Foreign companies serving global customers from Indian data centres get a tax holiday until 2047, with a 15% safe harbour for related-party data-centre services.",
+      "who": "Hyperscalers, chip equipment and materials suppliers, component manufacturers.",
+      "so_what": "The tax holiday requires Indian customers to be served through an Indian reseller. Structure matters more than the headline.",
+      "sources": [
+        {
+          "label": "Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221522&reg=3&lang=1"
+        }
+      ],
+      "id": "budget-2026-27-chips-components-and-a-cloud-tax-"
+    },
+    {
+      "sector": "AI governance",
+      "status": "draft",
+      "date": "2025-12-09",
+      "shown": "Dec 2025",
+      "title": "Copyright and AI training: mandatory licence proposal",
+      "body": "DPIIT",
+      "what": "Part 1 of the working paper proposes a mandatory blanket licence for training on lawfully accessed works, with royalties set by a government committee and collected by a new body. Comments closed on 6 February 2026. Part 2, on AI outputs, was due in February; as of October it was unpublished and the committee had not met since June, Hindustan Times reported.",
+      "who": "AI developers, publishers, music and film rights holders.",
+      "so_what": "The July ruling in ANI v. OpenAI cuts the other way. Watch whether DPIIT holds its line in Part 2.",
+      "sources": [
+        {
+          "label": "DPIIT working paper",
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/12/ff266bbeed10c48e3479c941484f3525.pdf"
+        },
+        {
+          "label": "Intepat, 13 May 2026",
+          "url": "https://www.intepat.com/blog/ai-training-copyright-india-dpiit-hybrid-model"
+        },
+        {
+          "label": "Digital Watch, Oct 2026",
+          "url": "https://dig.watch/updates/india-ai-copyright-committee-second-working-paper"
+        }
+      ],
+      "id": "dpiit-copyright-ai",
+      "updated": "2026-12-06"
+    },
+    {
+      "sector": "AI governance",
+      "status": "force",
+      "date": "2025-11-04",
+      "shown": "2025–26",
+      "title": "IndiaAI Safety Institute",
+      "body": "MeitY · IndiaAI Mission",
+      "what": "Set up under the IndiaAI Mission as one of the three institutions named in the governance guidelines. The author's 2025 case study for the ITU and Oxford Martin School found it designed as a virtual hub-and-spoke body under the Safe and Trusted AI pillar, with no separately earmarked budget and no published organisational structure at that time. Reported drafts of MeitY's AI consultation paper give the Institute a possible role.",
+      "who": "AI developers seeking evaluation or certification; academic and startup partners building testing tools.",
+      "so_what": "Voluntary standards on watermarking, bias testing and stress testing are likely to originate here. Check whether budget, structure and project selection criteria have since been published before relying on its outputs.",
+      "sources": [
+        {
+          "label": "IAPP, 13 Aug 2026",
+          "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-india-weighs-ai-legislation"
+        },
+        {
+          "label": "Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228315&reg=3&lang=2"
+        },
+        {
+          "label": "Inside AI, 5 Dec 2026",
+          "url": "https://insideai.news/news/ai-policy-and-regulation/india-ai-regulation-foreign-firms/16625/"
+        }
+      ],
+      "id": "indiaai-safety-institute",
+      "updated": "2026-12-06"
+    },
+    {
+      "sector": "AI governance",
+      "status": "force",
+      "date": "2025-11-05",
+      "shown": "5 Nov 2025",
+      "title": "India AI Governance Guidelines",
+      "body": "MeitY",
+      "what": "A voluntary, principle-based framework: seven sutras and six pillars, with existing laws applying to AI harms. It proposed the governance group, expert committee and AI Safety Institute that have since been set up.",
+      "who": "All AI developers and deployers in India.",
+      "so_what": "Still the baseline until a law arrives. Voluntary commitments made now will be read as the starting point for binding duties.",
+      "sources": [
+        {
+          "label": "News on AIR, 5 Nov 2025",
+          "url": "https://www.newsonair.gov.in/meity-unveils-india-ai-governance-guidelines-to-promote-safe-and-responsible-ai-adoption"
+        },
+        {
+          "label": "Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228315&reg=3&lang=2"
+        },
+        {
+          "label": "Impact Lab policy radar",
+          "url": "https://impactlabglobal.com/policy-radar/instrument/india-ai-governance-guidelines"
+        }
+      ],
+      "id": "india-ai-governance-guidelines"
+    }
+  ]
+}
