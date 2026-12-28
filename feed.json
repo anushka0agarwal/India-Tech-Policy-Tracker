@@ -1,10 +1,184 @@
 {
- "updated": "2026-12-27T08:50+00:00",
+ "updated": "2026-12-28T09:49+00:00",
  "items": [
+  {
+   "title": "MeitY Seeks Public Comments on AI Regulation and Need for AI-Specific Law in India",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81cVFlWHZJeTBlUVM1U0lZbFJkbTZnSXdwSFg5Z2t6UjVuSWl3VTJ6bVFRNXBncmFmaGFsM2dpSHZOdVVvN3ptYU0xUXBKb05yYkN3OXNXdmtVcXNjaWR0NGp2OXpUaEhYbjlHZjZqeU55RHBKM0RSdWoxT00?oc=5",
+   "source": "The Bar Bulletin",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Government has ‘highest priority’ to cybersecurity across sectors: MeitY",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaHRvMmZTWHdBNjFIOGY4SVh6aXJKcEZMak5tQkNEY1RFMndOWlpDUXlHS0dUSGRFY3ZSbzA1eEFMLUlkR0g5Sk9sSkVIWUlxZy1HSEpnQXNkeVk0M0hYblFYdlZPajZUai11SnNvVTJfeXdBMTVWSjJDY1F6VHUydWRfOVpZdXg3S1hVZEF3Um1BRDd1Z01GbG9rLXdRNWtxdUtnSVdzdlFneTZzNm43VjFCOEFiWDhtaWtvS0RidU9vT2h4RDRmOWhaWXRZZDZja3fSAdgBQVVfeXFMUG9UaVFyNzIwakU1T1I5bHBGeUpyTEx2TV9menk5c05LR1R1dmRVUm5iYzItbTdranhnZV9mNFprRFdXWktTbkVHVDlFOWotblNjeWNkYzl2OUlsbENOekJzcE8wSEhRVkpzN0pad1JGLVNTcUxhMWRLVjBGX2gtQXNnMm1kbXo2bEJBMXpWVFBIcXg2M0FyRU41eHRnS1pYbkl4VGlvUzB4WlJBYWI0eUFKNVFvM2FkNGhiXzI0T01rb1dwR3VxdmIzc0ZSdTJ4RWE4TGVFa21X?oc=5",
+   "source": "BusinessLine",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY examines safeguards for AI-generated content and consumer-facing AI systems",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcWdudnFaNTFnTkhVMFNBY0tycHYxQkpMZjFLUHRVdklmUUU0di1Gb001UzR3NTJoYXM2eXNzSXAzTXpORTR2dGNRMnZLU0VSdDFJOVowNm5UeUtFT0M5cEVtTGItbDlDRW9CemN2U1BfZHE2MEF5WWZYRlFPaUhjZk54aDNudWNZOHRlTjNrRGFETU04bW5UTUhPbXJBM3lOTUFnUmNPNWY1ZHJ6UEHSAa4BQVVfeXFMT3FnbnZxWjUxZ05IVTBTQWNLcnB2MUJKTGYxS1B0VXZJZlFFNHYtRm9NNVM0dzUyaGFzNnlzc0lwM016TkU0dnRjUTJ2S1NFUnQxSTlaMDZuVHlLRU9DOXBFbUxiLWw5Q0VvQnpjdlNQX2RxNjBBeVlmWEZRT2lIY2ZOeGgzbnVjWTh0ZU4za0RhRE1NOG1uVE1IT21yQTN5Tk1BZ1JjTzVmNWRyelBB?oc=5",
+   "source": "Social Samosa",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY Advances India’s AI Roadmap with Trillion-Parameter Models, CERT-In Expansion and Proposed AI Agent Regulations.",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObkxtbDc0QlRKXzhya09VSzNKQkNFUW9TenhWQ1R2cmd2eHN1SjNnUXZWcnlCaTZYSHNhVVVjUFZSZFVQeU16ejNkOVQ2SUNZSmo0ZFFNLVdYNHdMeUhoSlFPN2QxWE05eVZhd0h0S2JkTS1ieWktd0FnbUFJalg0TlRGS3p1OWZvN3RlaGl0Z3h1RzZZSUx3SDZtSGNGM1ZDYXNFWnNtREtKVW1yaXF6ZTVUVHdDWFRBdWVoLWJQVFoxeUllU1RxSTJxZk94NDFhYTJCcWdETE00NDZIQkhjbVp3?oc=5",
+   "source": "CXO Digitalpulse",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY proposes algorithm transparency, opt-out options for social media feeds",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQi02QVkzbFhBS0tVYW9QenlJeENzSkl4dVJQT2ZINEYycUREWjJadnJrUE5qOW9EZ3MwZVJwT0F3MTVoSXg4bDllcVBVcVZVYW15ZnkwYWxjVlhtZGQ5WnJXdUloLWtCLW8zZVlmc3VQS3NaMkxzbm9lMDEtQUNZaFNMSlJIWlBtQTNBX1dCZnc2Z2ZLRGN6LTdtQ0hhaXFORVpxYVU2U29ic3JIOVJ3aU9fWEhjb0FFaS00eTM2MzFoMXNnVFHSAcYBQVVfeXFMUEItNkFZM2xYQUtLVWFvUHp5SXhDc0pJeHVSUE9mSDRGMnFERFoyWnZya1BOajlvRGdzMGVScE9BdzE1aEl4OGw5ZXFQVXFWVWFteWZ5MGFsY1ZYbWRkOVpyV3VJaC1rQi1vM2VZZnN1UEtzWjJMc25vZTAxLUFDWWhTTEpSSFpQbUEzQV9XQmZ3NmdmS0Rjei03bUNIYWlxTkVacWFVNlNvYnNySDlSd2lPX1hIY29BRWktNHkzNjMxaDFzZ1RR?oc=5",
+   "source": "Social Samosa",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "From a dedicated AI law to AI accountability: Key takeaways from MeitY’s AI consultation paper",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTBwQWhLSXp6aWNJNGtjRHRpYVZWY1lTSGg4R2Vja09tYXUtYzc3emhncDVySlJYdkZHR3R4TzNiSWNBeUlfa3VFQlJPU1NjR2RNT0xtRlM2QWpyQkE4b0JMcU5LaXc0dUZWOHc4QlBVOGszb282c1dCS1dPRjNQaldnNTdqNGRVS3lOZ005bUNNNU1tSXdjbTFKMk11WWdMX2ZXeHFMNWZaNDlraEczamdOZjFRV3hOTnhvckxOLTBzb2Q1SXZkcHFzQkczVmtnNjRFZGpUY2JKSW9kVmE2V0dxWFk4eEZjWmhn0gHrAUFVX3lxTE5tMHBBaEtJenppY0k0a2NEdGlhVlZjWVNIaDhHZWNrT21hdS1jNzd6aGdwNXJKUlh2RkdHdHhPM2JJY0F5SV9rdUVCUk9TU2NHZE1PTG1GUzZBanJCQThvQkxxTktpdzR1RlY4dzhCUFU4azNvbzZzV0JLV09GM1BqV2c1N2o0ZFVLeU5nTTltQ001TW1Jd2NtMUoyTXVZZ0xfZld4cUw1Zlo0OWtoRzNqZ05mMVFXeE5OeG9yTE4tMHNvZDVJdmRwcXNCRzNWa2c2NEVkalRjYkpJb2RWYTZXR3FYWTh4RmNaaGc?oc=5",
+   "source": "BMI",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY’s consultation paper proposes algorithm audits, curbs on targeted ads for children",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYlZrNVpRZjdOaW14ZFZjd0hDMEdnUVhFcTlRLU5EUUhaVHdKYzBlWEQzb0JCVVMzZnNCel9sUG5jR1NIa1o5UzdvVlA5d1MySENkMGxPR1JhTHpNVFpILXdGQzZPRUo5alQzR1FqS0VCUjFIemp4UU4tYXVNU2t0NU5GYkN0Yi1hRDI3bTludHFwMlp6WWNUdTlRMURxVmgyQnZyS3dWTklxWm1KRUw2aVdiUk8xdTl3TEJMc1l6LVZtb01nWm5mamk1QVdDNExIcTNGVGhVc1dUUQ?oc=5",
+   "source": "Exchange4Media",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY weighs AI law, mandatory safety tests for frontier models",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjRBM3FzVHJuc2tHcmhIc3F1MFlqRnhkMG9vSVlya3FUYl9fSEIySjZwVzQxN2E1cW1GR3dKLWJUMWFnODZwbi1vcW11bkR4LWc1NXRQUWx5R0htZEtraGxDQlJiRmJGSkwwRWFuTUdUVWE4cTI5NGllVTJlUDhjbjF4S0dXVDNMbm9DM0NmM3RNQk0?oc=5",
+   "source": "Tech Observer Magazine",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "RBI, MeitY to crack down on fraudulent loan apps: FM Sitharaman",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVFhpenFWc09BN2JJejRLajlzdVJhMFpJVXk2YnZkUENJZldHbE1rQWRLRm1aVmNuUjZKXy1sbjNmZ2lUMWdOaUQ4LVhwMFVpQVo4TVY2MWFkY0tKdmF4R1ItR1h6Z0x2QXJfdmljUlQ3S0ZoMTMtMU50bzNHaGRWUk5KRDNjeWNjOGpzT2RSWkxNV19Qd3pKd3FIWlBCY0VBNVgxeFdNT29tVW1URDk1eXB6SHZ6Q1ItaXZHQkx3TmFuQ2500gHKAUFVX3lxTE1DRnpiZGo1S3IyNThGSUZVZ1RvX1pJT3R6X2tfS0htbjFjYjRYOUU4MlMyYm1YdU0zeUhMZDlqX0Z0dXJoRTA1NlhpVnBUZlV0TnJHT01ldDZRQ2Y3WEtLZ0hOVUo1ZmZsaVhUNXhod3pIVmRWOVB2TDlQcWNmalRvdUdLclc0VmV3Smh6MHJEaEU2aWtmdEZ5RUpVamRyMWFaeHZvQ25jUjRJZHNkZk5CN25wMzIyTTBsZGl6cjhpUVdaNTF1SS1qYXc?oc=5",
+   "source": "Moneycontrol.com",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY seeks views on regulating AI training data, user privacy and copyright",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXlvX0VnODBaUTFZZi1mYzdZcklDMUJ4SGxZWGl3QlgyRWNqRGRLelZPUF9jVC1TeWhJQnZzc192STVLeFlmQzF6dm1IVUtWQ2I1aFpKWHdZQVRabUFWamlBYVhqdl9YV3hwNzBCNkhRLTlNbEZVMGVYSmUxbzdCdE14QnZwNkkzVDltX3VqSE5EMEQ4TzVR?oc=5",
+   "source": "MediaNama",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "54 lakh content restrictions: MeitY to question Meta over automated takedowns today",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMi1FT2NQV3k0VFhNVW41R182U19uWmhRU0Jpa0xkZzJHbDN0U1NXNnBSRjIyQ3FOX3FVanM2MVNKd1N1ekxtc1NhcEpoRU1HbEttd25QaEE3bk9lTDFhWGptOXFGZUVlVmtSaWk0V0d1MVUwaHlQaXhkQ0VFTWg1VFRrc2ZlUGM2WlNlc2J2MGdCNWtBRTM0bUdqTV8xMHpfU0RYcGMwVmttLTgzbHh2YWF0MTJGOFd4WTRQOExIbW1BZmxDWEM0akx5M2xzOGJwRHhFa1RVUnk3d2ZiYVHSAd4BQVVfeXFMUDItRU9jUFd5NFRYTVVuNUdfNlNfblpoUVNCaWtMZGcyR2wzdFNTVzZwUkYyMkNxTl9xVWpzNjFTSndTdXpMbXNTYXBKaEVNR2xLbXduUGhBN25PZUwxYVhqbTlxRmVFZVZrUmlpNFdHdTFVMGh5UGl4ZENFRU1oNVRUa3NmZVBjNlpTZXNidjBnQjVrQUUzNG1Hak1fMTB6X1NEWHBjMFZrbS04M2x4dmFhdDEyRjhXeFk0UDhMSG1tQWZsQ1hDNGpMeTNsczhicER4RWtUVVJ5N3dmYmFR?oc=5",
+   "source": "BMI",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Who is liable for harms caused by AI agents? Here’s what India’s AI consultation paper says",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbnQydmlqMlZPbjBXY1RLbWxyNHBxOV9BRlVZclJhZFdXdUFQUFZOX1N5T2dLU09GbXViLWFRX2VSYmtfQWVWUHZtWW5RMUtEWUwyRWVHam1qdHByNnl5eUZvMXUwMDdfcVowM2Q4Ml8xT09QcnNrMHJWOTRaN29JZVZVWnJUZVduaDBrMXJFUEI3dzQ?oc=5",
+   "source": "MediaNama",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "India asks whether frontier AI models need safety tests before release",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXUxQU1pRG1EV0FtcUpwUXE4Qy1Qb3g5NklLYUxKNjc0akpZUUFkMG1STzZXa181ME54dkNHT3lIaUNfYTIxOFJyMWt3SVJaX0l5bDBGSmFjeXIxYWQwQ0V6alZPUFFxVXJTeExaRDF3ZlF6cDZWX21ON0dSS3diNjg0cXhEdU5TeFV4cVZHZG0wcjBNRXc?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY Opens Consultation on AI Regulation, Liability and Cybersecurity Risks",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IUDhBWGZGV0RKdDM3SkQzeldQcEZRZ3ZMdnVnak9CUmpEQldaSEVVVURNOEVsMG1Lbkl5SGZHRkpFaldjMFJPOVBuY0JIWXV2VFRua3pMRFNqNVBkWl8wSl9TZUc2dWJL?oc=5",
+   "source": "The 420.in",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Govt and RBI are working together to address emerging cyber threats: FM Sitharaman",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEFvVWtiVEVYSE5XdU1rU00tcllFbEliVW1NeUZwd09rcDJsZXBkVmFRaVdhN0U3UVZPU01mNWNfOXRCYmNuQkRLT3c2UmJqRHBVRGt1VkVobXRiUXlfM0p6RW5vQ1RXbFlWaUliLWRLMEFNLWpWRUJKMklhWEd6Y0VMRTVNdF9Lck1JSkRPTTl2eTl4OGhNdUNWbVpRdkRhT3p5QUx3TmZFejQ?oc=5",
+   "source": "News On AIR",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Indian Banking Sector Strengthens Cyber Resilience as RBI Tightens Oversight and AI-Driven Threats Escalate.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT09YT3Y5OW1PUm1zS2U1WXNVSTU1WWFycm9JSnNMN0VHNFA1ckEtTFBYSDFJdlhJZlJzRmpxWHZDLTJTelFLdmdzUi1mRWJyVmwtUUQzQmp0d09QbURXbi1FeC1XcVVjZHRpd3hHSUcxaVJ2V09Ba3RwSFFteUJnZGQxVG0yc0s2NUNHVzlWcnNkR0hnOWpyNk1HVEhZOHBSMTVPYWNTUS1uMnp0NHJGWkFpQzFUTExSa0FEa1g1b1NtX3p4NWRMQXc1b3oyQlZfTlgzSnVKdw?oc=5",
+   "source": "CXO Digitalpulse",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Axis Bank reports cyber incident, joins growing list of Indian lenders facing cyber threats; RBI tightens oversight",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVVWUlV1SVV4NWhMNmJ0Z1ZJMVp1cDVFS2pPbTUwUUoxTE9LSGdIRVdVRFJvMjlreTI2NGRQVGhoSHpKU2xaUXRxcUY3TXk2WDZhWXpvWFM0Vmd5Yy0zdmZhRFpYeVdXVXd5NjBtMXZpRGg2OUtYWHhIMkQ3OE1RQi1NQXBsNUJ0aVRvTGJFTldIZkx6ajEzVE9JNXh2YlhuOFlJWjViNDBoNE1FMkI0ZDdkcUVONGQ1NnFqa2t0R0NoRTZSX1RPcl90cmhEUkcxWWZz?oc=5",
+   "source": "SME Futures",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "RBI's SACHET portal gets 8,936 complaints against digital lending apps: FM",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOFU0SFQ5dlhlVkhZV3F4cXpNNWJzYW5fVFc3U0NIZFFVdFU2LVpBYm13d19URXFtWEFxcmNUNHFkcFVEODB4ZlhUVGRtTTdabWtxXzBLb3ViRnRueTlBUHJBOXNKeTljQkN2STRjb201Qk8tcnpjd25CZ1g3X1htVDVUNmhnV21Ta3lHMVUtbjNZeUdsRnRicUk5eGlYemlIQVdUZTN5a1NMNmRfQW9GZmVYWUVnTHFOczczMkpEblFOaDBEaGZJQU1mTHlXQkN2VGVGSmw1SdIB3AFBVV95cUxQT2ZfeXgxWWZud3F5VV9aSnJUWmlISHdYazZGU2NUSHdKekwxcTlJdjBURlFIeGNieGwySXZtT2tlSF9qRW9ReklvZEIyclZGU2pYcnFCakFKbW5QUnlSMWZwa3pOTHBRNHRrSGMydkFsQmcwMXZtWE5iSFVPb3lMcHZqcWZ2YjYwU2E2MUtvNGtPYnM3WC1MTEZuMGhSZ1hIYl9qVXZjMVliaG1ZdlItT3htbkstVjY1NW92cEhLRUVRR2R2NEhTdE9yTDRieC1BZE5QMzFSUExrNTJn?oc=5",
+   "source": "Business Standard",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Groceries made up 25.7% of UPI merchant transactions in November 2026",
+   "url": "https://www.medianama.com/2026/12/223-groceries-upi-merchant-transactions-november/",
+   "source": "Medianama",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "NPCI leaves 42.4% UPI transactions ‘unclassified’ in November, down 7.2% from October",
+   "url": "https://www.medianama.com/2026/12/223-npci-upi-transactions-unclassified-in-november/",
+   "source": "Medianama",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MeitY’s AI Consultation Paper on personal data, consent, and copyright",
+   "url": "https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright/",
+   "source": "Medianama",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Now, Jio Payments Bank loses Rs 3.6 cr in cyberattack",
+   "url": "https://www.medianama.com/2026/12/223-jio-payments-bank-cyberattack/",
+   "source": "Medianama",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+   "source": "SEBI",
+   "date": "2026-12-28"
+  },
   {
    "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNczJkdXF1aVNwaE9kTGQxZjIwQjBqLWhoQ0oyanRLSGxYM0gxZDRlSVFvaHF2d2dzdVprd2xxVUhnTUlCcU9TN0VsZmR4Z1RtU0xQVXFJZ2xoQ01qUi1iOEJFdU1LN2dLTkNFbXZtY3FfSVhUNGxROGk0ZUJEOHFFOHliVWh6YS00ZGh3NWNGVjVuY0JGVlBVaGdkcXctTmZNZU5FYTN6SDB2ekZVazdZZ1doMW1DMDRrc2dBcW5mcEFPaFV4QnBJOWFtZDdDSnFuUmJTY0ExZGNtc05RYTVfSnBSVDVmVjB4cUNmVWlrN2ZFQlnSAfgBQVVfeXFMT0UxWm5Cdzd6SG4tNkZzcWhMUko2VmxRT0liUWVabURWaFNKSU80LWFtUFNhSURpWUlLY29LNENFZUh0eno5RUx4ZXVlNnBvbE1jOVJYVHRFcWt1WXhkY3FqenFDbWU5TDdTRzRhMDRjNmtxVWN6QVlSQW5DbkdaOVlFNV9XcU5iTUtjZmk3bkZrNDRRVjF3Q2lTOVBtT0xobU1DY0NSQ0l3dHBQQ2laR0N3THAtR1dIU0ZoaE8zUW55bVZiUmVBMmx6TkZSSU5nbldTaXRmY1dSQkR4SlZmQlNKOVhyVUlxSnY5bEJKY2Iyd0FlQjkxZ3M?oc=5",
    "source": "ET Government",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "MeitY Launches Open-Source VoicERA Voice AI Stack on BHASHINI Infrastructure at India AI Impact Summit 2026",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOamdkWFgwWTYzMGhIbFV2dHlpa3VyUGtyZVA2czg1Y0VxUVhZc0JjZHdENXM3Y3VIbWNoSjdYbWRYdVRfelU1WkQxNF9yaGFFWEpWX3Y4ZTNBU3NndURtR0c5akdlTUlDMUNoN0VCTGh3UHJkSEN1SEpBZFhfMGVXZGV1UzliTzlHRXNncGxuT3Z6MGlPZmw3Y1hLX1J5SE9lYTdKaUhFbEhxT2pLbFNCN2JEOXp6c2JFVnp1aTZFQWVOTkFFVm9DQlRHNmJMdw?oc=5",
+   "source": "DD News",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "No such thing as ‘digital arrest’, no agency arrests anyone on video call: MeitY urges citizens to stay alert",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXF6ZmhCZHRyOFNFX2R2ZVRRclpKV0dxbHBjNDFBSEo2MzAwelNScG0xWlY5alpIRjRXQUtCSUJEOFFBTVVLSDFEYXZ0M3NiSDg3b0M3M0docFE5VzZKb2FtUTI2OUZzYUxiUW9GX3k0aTZSaEFHWEdySjJrLWJabEh4dC1xcjhrS2pxTi1iOU5uWFYwZ2F2dHF1QlpZQVNaS2RfQURaY1FIdzVBU3cxVzF2Y09zRjUwM2k5VVBBdnFTdVJTTGRTYXRrQm5GTXJDelHSAd8BQVVfeXFMUGtnNkxoN0lmaEp3VjNSVFFnUVk5bGQyMm1MdkN2akE5ZUhCMFVXVW9lYk5vOWxiRnhLV3plUEJULThpZjhZeGg1bGl2RGxNUUZiRWJvTVYtSkxoaFRBdk0wa0Q5c2Ixak9lR1JjQkNxbzBkSWpCY0hBUERtUExua0xGWkRZdUlVNUpXWTgtWXUyWWZmSXA4blBLLXpPeVdSMzBBdkNWNGt1Q05pTzdtLUZWaVY3Q0xNTWpSdVlSNDdPUW1FYW04RlRoYUJWbG5Dakt6aHlxMHZPRmNjQTQzNA?oc=5",
+   "source": "The Pioneer",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "We are working to support at least two players to build one-trillion parameter AI models: MeitY Secretary",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaGpucUFEZldMU2VxYk91LWtDdjVaTEhSN1hBWDRyY2NjQ2ZzUGZaRWlmTzdBVl84Uk84YTFiRXdMU29sZE5RVHU5cWVyLTJEcUt4VENhZ1B0c2M0TWlBcXcyaG1lQ2RhVkVlWFBuRDRScjE1R1JCT2wwU01nQmM3dUp5SXlkS3RweUx0Q0JPSWZiVmVuWUlZMEVic3BlNUFnSzFoWGduZ2xJbjFfWUE5dVRTMGRNdkJxXzFwX25FVllWeDVROENMOFlkWnlXdTg5X3EwbGhySVNOaFN6N3ZObTd1YmxCSFp2UEtKYnhWRnlNejZvdlM0NzRyUnFCLWtM0gGHAkFVX3lxTE5URjZzUUpJeE12ZE9MTVpRZzRnMG9hY3d3TzlmU19hVGtFTEZ3cU9lZVF0VkNvSXNRM2NXeXRFdFVrckZPcHUyUWdYdVpaeVFVN0Fja1J3NlV4TlUtZTJSVG8zaVRXaXo2b0k4RmtIR2dlempJZXBBeWJWQnFBLXJuYmd4bEFMVlNHRFJMdnpFeXJoZHNBaWR0MmkwbGZIUXc2amxZN0E3ZDBQRzhNczJ1aTJXbjZfbm1iSndBN1B1c1FLOTdwRTM5bnBYalNxdkJVc0I5THBhX1g5N0p6VUZ5ZGwteTRzaW8zVVFnblJNN2lfbWhJUmpQYXJaTkhNSFVXTDhYUlZv?oc=5",
+   "source": "BusinessLine",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "India Proposes Three-Tier Online Safety Escalation as MeitY Seeks Public Feedback Till January 31",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFFrQzdWTExHbi1PYlA2dTBwUnllSURqcUtUdGRkSXh3NTFtRm1zRWdaRXo5V3Z5SVJ1Z3VoWmZJNmVWZnowSVpBaFlwanF6d2hsUG5aZ053TFdiVWVpU1RWd2FJNVBJOFNKbWFkRC12Y0pGekRlS1RUZ1N3MDRjVkRicHJKWU11X2JDUWlpNUNfR1lkOUJQd2JZQQ?oc=5",
+   "source": "Pragativadi",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "No Remedy, No Autonomy:The Revocability Gap In India’s AI Governance (2026)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWm9sUU5YdkE4ME1OdjAybFFWSHFXTS1zNUF0OEdXV185RDl5ekZmdHBqdkpSYXpSakNNMWxLQTU3OUM4OGNZUm45WjFOT1M4amFkOEJPVnJvTlo5TVVaVTFUbWhMNXRHbXdvNG40TkR2V1pzR0ZEU3g4d0s4eUJnaWVBeEJBZTVJZGIxdGFWNA?oc=5",
+   "source": "IMPRI Impact and Policy Research Institute",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Editorial: AI regulation needs a balanced approach",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOem44R1dkdGlPRUJoaWQ0LTg5Rk84QVVtMmN3WVN1WmZ0NVFzX3JBMVFlRmlpd1NTcXlsUVBWZTdBU0VPY0p4dFZsU1Y0aTFtendrU1FzRW1DTkZfSXdWUDFrZm83NmhTS0dGNllWZTdQaWlLcVRWSkdKc3hlRk55V3dR?oc=5",
+   "source": "Telangana Today",
    "date": "2026-12-27"
   },
   {
@@ -14,9 +188,33 @@
    "date": "2026-12-27"
   },
   {
+   "title": "IIAS AI Governance and Risk Management Training 2027: Enrol in a Self-Paced Professional Certification Programme",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EdDFkYjVGQVRWMk9TUE5xVFFzQ0FDNnQwU2NveXVRRTVSWHhYMlkzbEcyMVREVkgxdElya2hveks0cUlreXJHT3dybmRlc3ZKVndWZjdqYjNCRTY5aGJBZ05EVHFaOTljb0UySUNCNHlUelJz?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
+   "source": "INDIA New England News",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Sen. Bernie Sanders calls for immediate AI regulation in Congress",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xc2xybzdqY3hzMjFfckdzT0tmMXM3OUN6c2s4Ykg5UjB5VVBpdzdmZURSekI1bDZ1THl3bF95NG1WTGpjMG41V1pKZGVNV0NaR19uSU8tRTBiUE9sekV30gFcQVVfeXFMTVZlazUtSHh2aXhWdy1DUXVlM3VjMUJCQ1NPUmRQYnlHZmRJOC1URHVpeDFOa2dXUUdmUVduSmpqb3loN0hOMUl6dGFFbktZTkpTN28ydlZ2SXE2Z18?oc=5",
+   "source": "Modern Ghana",
+   "date": "2026-12-27"
+  },
+  {
    "title": "Client Data in ChatGPT: DPDP Act Compliance and RBI AI Guidance for CA Firms",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0pyZThJMHdwSDh5bDM5TUpuOTZVU3AzNndibXR3VFBsQ1BtZU5MWkx4MGE3RXhNaWxHQUdpUzJRdUstM0x5S1J6SGVKU09WN2M5Z2tVbkRlOEx6NFFFTDdkZjNyVndEdmo3cjlTRklzV1ZBd0JCaXBxR3BILTZzdWViMjlES25TM3FQQkxtSExEbktjQkFIN2RfM2JvM3l2N3NJa1VQb3ZRR2NwZnc?oc=5",
    "source": "TaxGuru",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "PM Modi Inaugurates RBI’s Data Centre, Cybersecurity Training Institute in Bhubaneswar",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWtkSTFnODdWRjBmWU05R3lCZkttcWZmZjFlc0RybG83TkVCcFRBeGVoZVR1YjZKRFptaUVaTGxfMkliLTUyS3A2emUzc2pkX1hJaW1TdlNOQ0FmVGhoUnU1Yk9rTkk1ckp4RFRLcm9lWkxidFRYQUVSdU5RbTJsbjItb3hxQmFDTHZJdFl6eEVlNlVINjdRWG9wM2ZaRFhldnhHLWpnSnN5NjJjRTQ4?oc=5",
+   "source": "DD News",
    "date": "2026-12-27"
   },
   {
@@ -26,10 +224,22 @@
    "date": "2026-12-27"
   },
   {
-   "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
-   "source": "SEBI",
+   "title": "SEBI grants stockbroker license to fintech firm Tradomate",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUZlWG90OGcxd1FpWHVUeTJ1WEF4NXFtSWtBeVhqN1N2am9JLWJRX0dicUNJN0RUOFhPUlp1ZmRtZkxUbi1wVkd4Q3FiRDVxLU5saTNEbjY3NkkxaldkS1NRWm8zQVdaNzNKS24zbzZfVm4yWFlwbVVxdHpmVGVaZEpZU2JQbkk1Y25fcGlnOA?oc=5",
+   "source": "Tech in Asia",
    "date": "2026-12-27"
+  },
+  {
+   "title": "Year in review: One year of India’s RMG ban — what replaced real-money gaming and what filled the vacuum",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN2ZhQXlJZGEwTXFZTmxvQ0V5dXB0NzU5eHA0b2VmeDJCU1BITnRmRUV4ek50dW5OekppT0tiaU1oUjAzbDl4SkE2X1pmUUVHXzJUYk9lRWE3RkZVcnBkcExwdndyT2VJOE0zMXZmVEJtYjA4MjZmNXFkcTl6N1BNS1E3TEVOSTRxSms0MkZ0NnVSN19ydHpFaDlSWEo3Y3ZSNGVCSWhjeFdTcUgwQ3o5aG1JN2hRN3RPN1Z1c0hDQnN2Z1l4SWhtS2tsWVZnTHQyNE9BWEpONDhCVE50U254RGJKQXlXNC1QUHZPblducWRHemV2R1gwZmEySTlaaTDSAYQCQVVfeXFMTVdLSWV4OXJsajBRN2JScmZIOHI1U3BJVTFycExaeVU2dHNvNWpFbE9HUUJFcXg5NklveHo0a0JHNWNpUGtvYTM4azFMQnpmNVgtTXpDYXZ1bDdBLWFZUF9lOHh5MGtqRGF4aEN4OVJmR0d5SlBuZzltdDJ4MlFYazgtVmpvbnBHaTFsOFdfWW1FbFN1OGtYUjVpTWdiRmNiclUyUUxvdVl6WXdkSU9yUVg3c1FvU3VqeDByZ2tHZGNXWHpFbXFkcmRFbDhDOG5pcUJkczVvQVlMbTNsOGR1RUpuaHZhc09RUWdhTThhX0tER3hBTnptNGhxejhOVEhXR0ZkazA?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "MeitY unveils Blockchain India Challenge to boost secure, transparent governance",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVB0aHE3SGRWa2RSaWJaT1BFcmRMVGliaWt5bnhxLTlER1pzM3VBamhZX3RGb3RjM3JzRjh1cVIxcDhCaF9hX3BDWWd4bXpmVTNucWJONC1TdUU2X2tjZjdHa0VoOERUVFE5c3djWExUb1kwWFlsVFdfQTZScjZsMHdMZzZadXJQUE5HZUtpdDVFY2xwcVVTZGF1VnE1VXpuSERRTTFGRWM?oc=5",
+   "source": "DD News",
+   "date": "2026-12-26"
   },
   {
    "title": "MeitY releases consultation paper on regulating artificial intelligence in India",
@@ -59,6 +269,18 @@
    "title": "MeitY proposes framework to crack down on clickbait content | Tap to know more | Inshorts",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVNXWmdHMmowZTFpeDhOdE1EV2pPOEQ5Ync5OTNfUUdNLXFqbjZWcVBlSGdvWWFJMFA1VnNlbEZEcjFybUx1YU9LcHd5NXk1Ukc5NWlqc3RoZkMyV01GOGFoNGxldkVGU0pqdVJ5d0hOSGRVNUYzWTd0WnkzUlVtSWI5LVNMVFFkVF9FSEZyeXlmR0k3QmFvajR30gGfAUFVX3lxTE1GQW1jTjVLbnVzLWhTdG5ubEdqVDFNMjYtaGpRMHFEcmM4d09qSHhKWFpzZDktTnJEbFFxWEVGVlZqR3hDQWxHMWk4N0JNYXZlanZOYnEwVDZwN1pTZk9JQ194OFVsX0NUZTJVekRidFlhczVKNHk2dDVtQm9JV0hIbWVpX3FoYmhxM0hzQkdWVEgtR3N6WlNpZDM5Q0c5Zw?oc=5",
    "source": "Inshorts",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "IndiaAI Mission-supported Chariot-1 Foundation Models Launched to Boost Indigenous AI Capabilities",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVJMV2ZubVJFekN0MXZfY3laM21jdVEzc01zcDZTU0dVS3RidVJhZzJXdzNKWTJrbkVwenYtR0xKT251dEFXdHYxTzc3S21DZ1UwNXN1U0Y0b0RfRkNlXy05UDJ5SldiRjRRb2ZHbmlISTJsMGJSRFJkVHd1M3VoSWJnVmRYVGdwVnJMeEp2QWFBRk5Ka3pDXzhuMmRua1k0dFRDVW5OVWU0dUdkU2tlak1SNldnT2lNTDdsLU40TDdCZw?oc=5",
+   "source": "DD News",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNXVIV1l4MFRLTzZRNlY3WGhjNTlsMGdXQW5pYTY1cGRGYmplQkluZEE5Q1JNNXI4aHRjNE81Y3phZlJpVkR1SlR2cjV0T2l5bzV0U2VadlAteWw4ektvdzlkRzM0Y3ctZ3I2d0s1dU8wY0ltQ2RIdk01Umk3U01ZS0pKbnpxRmRhNGYtdnloZzFQLVdhcXUxMGpvaE9iRU1HVDJYRHA1dGpnRThDU01ld2szaGNjZThJMERGeDBQZzlHaXhhZzRIcFB4bkR4NDE5XzR4YloteXlhQjNCMENiX3UydWh4SmR0dkYzTjZSei1abU16eHZpdDdWLXdmdTdo0gGGAkFVX3lxTFBVcnRlT1hXYWEwM3JLQkx1alBxazRTeTA5V1R3MjdoNmc5MGR0NFJobUROaWtLU2U2cVFKRzBnREFKT3JIMU5jWG4za3ZzY25kOXJpWk11Mkpad193aFVJZnY3STBpVFlUc3EtUmxYVFdzSGZEV3MzSVlNdUxJcWZzYkxqZ0JIdUxmQkJTOEQ3a1RKbHo5bzU5RDVoczJBaTZRZXlqOWRsUEl6aGt6VTlzQ3kzT09ETU9ubjFuRzFtdWt1RnY4REhtZk9SVnJfUndfMWpMdzJ4OFVydFZqRjlncUt0WWFEcDhQeEVYcjNXQXBKWDJpNmtDOHo5ZWplQlB6ZlcteUE?oc=5",
+   "source": "ET CIO",
    "date": "2026-12-26"
   },
   {
@@ -92,6 +314,12 @@
    "date": "2026-12-26"
   },
   {
+   "title": "Altman warns AI has reached turning point, urges stronger federal oversight",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMS1FLTJ6OWNURWtNVnppWmlmYTNqMlBVMGVKM2d4UnNGUGhwNlBrTDdBSmpyUmtLTFNXeVRpOVpEVkFaM2NnVW50VkdNeDRZeXVyc1hrZS1KOTk0aFhPWW1ZOEFuTE5GR05iSG5YbEx0QnVkMktBcEh0WE9TT25Gb3dOdWU5djN3dUF5YU4zdVN5RDdEcVhOR0FMRTFUNFNycFJUZHpwNVJEdU9XZVJCR2VSUjNqam01RjkwMmdnSFVGVFRCRmxFQi1TdHFicTRwYnVfTzFQTXRYa05fcllR0gHkAUFVX3lxTE1sOUFOQ2gzb0VyNUVqUHFBVTFlV3FrcEdXOTZfYVJwRWhOTHNTZkFJSWpzQ2VVS2llS3hBV2tZY1U1ZVRWa0VmOG9VVFlwLXhsdTM5aHR1eGMwdkRBclE3UE14a1BZT3hEZlF5eUQtMXJZaFM0ajJPTzYxVXpfYXM0andwTm5MYU9PN2RRQ0N5NE1zeFlKN1VxeFgtanVTVWpfRkxsZUVCbGEwdTNWUVkyRllqQlVINW9hdDRNVnB2d0YtNE9ieS14UTlIVURDRVRzckZCQlk2WHZJSVk3TlRjbnczcQ?oc=5",
+   "source": "ET BrandEquity",
+   "date": "2026-12-26"
+  },
+  {
    "title": "Ashwini Vaishnaw calls for AI regulation amid rising cyber risks | 'Cybersecurity threats have grown exponentially' | Inshorts",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1BPbTM5dEJBc25CWGc4ZTc3a3p2T2RyT2psVnI4aUJzNkltNWpFTHpPV0hOWTBvazNIZ082X05ZY2NCcDdFSk5LMVFTZTdDbVpTdW1Sd1h4czdJSFlPaGlHVXVqZ1ZTcXRfT0l2SU16NTJveTVNWk05WnZtMTRGcTBFY1FmZDYzWVZBMkJSVEhDaGdVQW1mWUtYdVFfbGcxcV9Od3FScDNGR0XSAbABQVVfeXFMTi1EcGxieUppM2YwN3prUFB1WkpmOHRQSGpwOXEtNkNpdUppeF9iY2Q4S1Nnc25JTXBjOUtwUGV5N3I1RERoNGxZTlRlNHl0d2o4aGR3UEJkcTNMR2RVa2x1WXJ3QnpmMmQ3U1JBVDFjbnRidTdXNUZDbmlpcFFXT0R1djBHNkhpTVlvZm1YemdpeDhLYTJneTAwdWFYdDJySHVvZldCaG1fTmVkX2lNWFU?oc=5",
    "source": "Inshorts",
@@ -110,9 +338,9 @@
    "date": "2026-12-26"
   },
   {
-   "title": "Bankless sees tighter AI regulation in 2027, with crypto protocols offering open models a potential refuge",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xcWRJZWNzT20xYThlTXlPSFdSRldMajNfRTA0RHlTcS1DSnZDLUltX09SalpsN3JYd3hsVDdTN09TR0RVeGkyLVFFWFNmazRkZ1JMb2EwSWc?oc=5",
-   "source": "TOKENPOST",
+   "title": "Baguio AI governance council proposed",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWRZVGlpbEQwTG10OHA0M0loTlozRnRxMFdxU3VEYzlXZUpPYktXRGpvTHhOQUZrV2R1eDEwRFp4aFo1amM2bTB3UGFLNGtDWWFRbjYxMEQ3V09lZkRNdEtJRTRuYkw4UHZYbWU0QVhKZXpSS2x6ZjlwbXZIVGtwa1NR?oc=5",
+   "source": "HERALD EXPRESS | Baguio City",
    "date": "2026-12-26"
   },
   {
@@ -122,9 +350,9 @@
    "date": "2026-12-26"
   },
   {
-   "title": "IndiaAI Labs: 27 of 244 Operational Across 23 States",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU1xTElVaEVuZ1RGQURxM1NSRXd4UWZiUWxlakg4MllyTDgtQzF1MlZKNXJFdXhHMGJqUWZFRWN6amVGZFl0Wkx0eThIeWNNMlVTZVJDOV9MRWMyQjM5V0Q3RkhLYlkydUhpVGNjUTdSVTZDVmtrY2ZYdDlUb3NjaWc2WFdjT2l4?oc=5",
-   "source": "TechnoSports Media Group",
+   "title": "7th Global Fintech Fest 2026",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hRGs0UzM0RTBVZTZ2UWFVRThZa2l2TlVnLVpmOVFocGpoSENWZ3lTNFljaW1BVXZJbVRFejlJVWNrV2xNNXd6SEt6M1pOekRDQmRCaENkQU15aVFLN3lmaDlQSzVmTk5ERXI4czRRc1Ria2g5ckdn?oc=5",
+   "source": "Press Information Bureau",
    "date": "2026-12-26"
   },
   {
@@ -132,234 +360,6 @@
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV3AwekxpcnV1b3ZqQ0N1RG54cFRBN0x1bzJPb08yTXZGYzdhU1M3VkRfZTV6eWtfcHN3Ymw2U1FSNTZudHI4RHhaZzRFMGdWNzlyb2daaEhKdS1TdE5BSzk4NEQwSjhiakZYcTAzWEp0aTdteDdpWFAyVGFnVjhzd2FNdmVsTUk0YnAzTk5qUldRWFgxbTVGenNjaHJqSVYzQTM0WVpOZW1Hd0liN1J6Z1UxWU16ZUFnM2ZCcUdBUXlGLUx6TGN6cUw5UW41RlE3aHdMWXNZOHN4eDJwMTRhNlp5NC1EMDRvM0RTZTc2Wnp4ZE5acVZCMQ?oc=5",
    "source": "Decode Civils",
    "date": "2026-12-26"
-  },
-  {
-   "title": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5",
-   "source": "Indian Startup News",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "₹92.54 crore left Bank of Maharashtra accounts in four days, through 1,113 transactions. Six Indian banks disclosed cyber incidents between 14 and 24 December. The part every customer should know is what changes on 1 January 2027: • Bank's lapse: zero",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1lHdUFxUTNKaGtVNXdpVFRaVFFETEZjaVVFRlgzaUxmNzB5ek9SMm1vRExVWWMxRjJpVTQ5N2VtVmJDSWNaeGlTSWJDOTRYUF9MYlFmYUFISzU3enJ1akg5RlRjc3FQOUZkX3ZNRXhJcnpSWURRR1Z2Z004czZfQXBSaVlKQTYwVWl0V29YekdTNmdjWWFhMWxnMFBXUmJNaWF6UVczYzlHR3M?oc=5",
-   "source": "LinkedIn",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "India wants to become a chipmaking hub. How close is it?",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzdZSWNsQzIzUHUtRlZqcTBmNXdxc1hfSDFSOG5fLVdkQ1Zfci1aX0RPRkw4ejZoTXhFOEZVUGg5enF5cklUeXRJMEJSTjdtWUxFN3h2WFRtbTcza0hLU1BoM0hVMDh3LUxIbGN4ek9BMlZWZnNacWkzcG5IR0gzSGRxX2k4TGNBaTJzM0t0UENUQlJCakhKOUNOR2VKcVFkM0pwdjUwSWpoX3VjT0HSAbMBQVVfeXFMUEc2bzBqM2pXb0JsOExXRlRvNUt1ZU83MnRPQ0ttWndjOUhrMHVtR0d0TkZjT2IyaEpMekRpQWpFMjAyWHBucnBRcmY0UnViaXlPQVhYUTVRMW5TUXJhWmg1LXZEbDZFUERtZVJVQlZ1VUc2WlR4Njlxc2thY0EyZlhkOHhkQVV0d1RzTzFLWmNwN1dpNUdRT0VBWEoxa29PZHZQUXV3b3lnTnNOQlFPdXFfcEk?oc=5",
-   "source": "ET Now",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Under MeitY’s proposed framework, AI models may face mandatory safety tests before India release",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2pKMmRFTEhmX3F0RFF5LXNSdWRYRU9uU05XblhHRFJrUk00UzVldW8wRGFMT29GT0tpUXlxcktVdHRFVEN3aFZadjJaWVhVYlN0aHk4VkdrY000U0FxeFhLS3ltVk1sdlBIekRaaUdOa1VPeU43VGp2VE5pYkJKbUk5WUlFc052VzNBbjdvVmIyNW1EWHhBaXlRM1ZzTHdHdFNCOGZyaUc3M2dibVRpVi1kc2Fya3hVM0JQQzZ4VUZtV2hIN2E40gHMAUFVX3lxTE5EbncxczhOZUlFVm9qMHVwN0VqRlhyYmhqa3M1SS0yRG9vSk40RWIxb0RURVNZRWprUndCVFFGdUtFbUtSOEE4SE1KQ3VMVWZQV05nOVZZMllLV0Z0bk1zMW1qQjZXTzJ5dXBwWTA2WFN0ZTJYRlRZRVYyNW84M1BtaDJjeTJsRE9kTGlNTXc3UWNoUF9YXy10SmxoOVJHZGVQcHNvUXhHUkk5cUlTLWdBcDlwX056bF84NDVwQUhzNlFlakhibWJxb3Y1dg?oc=5",
-   "source": "ThePrint",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY unveils Blockchain India Challenge to boost secure, transparent governance",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVB0aHE3SGRWa2RSaWJaT1BFcmRMVGliaWt5bnhxLTlER1pzM3VBamhZX3RGb3RjM3JzRjh1cVIxcDhCaF9hX3BDWWd4bXpmVTNucWJONC1TdUU2X2tjZjdHa0VoOERUVFE5c3djWExUb1kwWFlsVFdfQTZScjZsMHdMZzZadXJQUE5HZUtpdDVFY2xwcVVTZGF1VnE1VXpuSERRTTFGRWM?oc=5",
-   "source": "DD News",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY Launches Open-Source VoicERA Voice AI Stack on BHASHINI Infrastructure at India AI Impact Summit 2026",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOamdkWFgwWTYzMGhIbFV2dHlpa3VyUGtyZVA2czg1Y0VxUVhZc0JjZHdENXM3Y3VIbWNoSjdYbWRYdVRfelU1WkQxNF9yaGFFWEpWX3Y4ZTNBU3NndURtR0c5akdlTUlDMUNoN0VCTGh3UHJkSEN1SEpBZFhfMGVXZGV1UzliTzlHRXNncGxuT3Z6MGlPZmw3Y1hLX1J5SE9lYTdKaUhFbEhxT2pLbFNCN2JEOXp6c2JFVnp1aTZFQWVOTkFFVm9DQlRHNmJMdw?oc=5",
-   "source": "DD News",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Meta to meet government next week on online safety, says MeitY Secretary S. Krishnan",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXNBX002TkF3UzIyQ1JQM1JNZ1YtRVlBWEswMzBjcDY5UE1WXzlRWm5EOFZfQU13SkI2TWVZVDlzMk40V2dxWTRfOE1qN1RvZklYRFhfV3V0QVYxY3YzSEQ0cHVmX3Q5bjRyZkFlc3NjQ0hxa3RBTEE2TzdzUjZFeUhaWE1rWWxCUGppWU00d3JmRmFhTHVCM3hPRmdJWC1BSTZxYWt5LWVyMFBkdGVB0gG0AUFVX3lxTFAxQ1FHTTBRZ3JEYUplU1pGV3lRLTQ3aVlxT25TNG9vdjRlMjZuSHU3dEJFbVdPeXFEZDRzRWJoenRiazFvcG0yQkx1MFZaVDBVSTV1Ny1xVURsb2JoMC1kazRKSlVOcGQ5aFlRWjk1a2g0UkdlOG5BNWU5MWxCNThTeExQZlQ4aS1ZZkhTeWZUMEVMRWJMRW5JbHVVYXNnNkxGZEpSbGtxMmhETlk5QVAwSW1TeQ?oc=5",
-   "source": "Storyboard18",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Meta officials to meet MeitY next week over takedown, blocking of social media posts: S Krishnan",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcVUyZjNpeUhwcXZWeDBqdGhhd0VzbFFsVGhrR2NtaXdISVd2R3ZsSUxKWlZqRGxFSFBYZ0JiMnk3MGtIdVphZExUd3ZIcURnbEFheG8wc3JyMFlpeVVaZUJjTm9SNWRLbXc2dW9rN1ZhRDJOYnFtTDZFS0xLYXVsTDJMbEJKblBFTzlnX2Z5MDYweElydkFNOTNFdFhESmd6eEZhd0kwS1pfcEZteFRydmMwXzZUbUU0V0pGbTN6d0JzZVBvNGlQTDcxQVJScEhDWWREb0RvZ2ZGakpnVUlBVTF0czlDRG94MktEYXVaazUxdk1pdV8tWDdyUHNraFpm0gGGAkFVX3lxTE5CeFNpWUg2ZGNoem55QVNvclI3M1h3Wk9DMVFGU2lYcEhqelZ1azcwUkE4NkZadi1ZS1dZbktvZVF5ME0wSGhWZHg4WXlfa2xkLWM4TWhXWExXTFBiTlV1QzhRZ0RpVnlwTFdmU3A1Q2NybTZPM3BBcXpITXZBOWNxcUxnV1pTM2wxeHRTTDZSN2FLZTY5ZmlLVkRtMklnOGd4SDE1ZUhOUUhtdlhGV2JOVnRSdzhTeDZhdTZjdDI2S3EycE8yWVNtSjlqN0drM0pmV3VmM2I5WExmWUo5TVFaUnlTMU5RQTZtMUVmdmdZYnlyOXlkcXFyV0U1YTQ0X1NfUDVOUHc?oc=5",
-   "source": "ET Telecom",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "No ban on anonymity, but verification looms: What MeitY's online safety paper really proposes",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUhMNS05MG5XVGRCQW9FZ1J4ZEhvNkFEZW52SzVjc3dhYjRHd1cwODVmbkdPaHd1eE56Z05pbTJuUUtuTmhLWkYwbkowdTY3akkybHRMTEpQMW56VTdpOW9JSzVwTDJfaHl1QVlvODkxTTNubFB6WUh3bi1HdWFvN3NVOGphQmR5TXpxRUZ2bWQ4ZHB3d0dfUy1CZC1JM3MtR3dRV0N2QlR0RXB1bnAtNHJtXzZPMUVj0gG-AUFVX3lxTFBZbEM3dDZZdXdkV0FsVkhMenNXa21fdkJpbzlYUzl1a3E3U3BLTnZIY3RPNndPVHE2WkxPRDVjMFo1alZCaUotWjR0TE1oLXZuV29kam9vaHdKcG0zNGNLMHB5UWdsTW52UDY5TFJnSUVJbUFVQzlTRzlaWVJTRm50UDJYbVNMSHlXZDRxY1lXWGJ5eUlOWWt3VVlCTU96cHVaVm9wNmplQ25OSVA3Z2RXNkpFZFNlNXMtWWtmNmc?oc=5",
-   "source": "Mathrubhumi English",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "India updates IT rules to mandate AI labels and faster takedowns",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYThsOU1jZVlqSFlCbjhzTDh3OGM2Qy1LR3RId2pHZUthVjJlUUh3M3pUZXlwUEtTWjZ0VUU1SmhOVEpmM3ZnSWszSlQ4Vk9vdnJZMnVZMUlldFB2OXpiakZUeGtRcF9vOHZzNUN3VUpfemt2VVhXZkVLb2E2ZUgxNXllOEpqVlF3SzFiT0Q2b1VqU2xHOHZEcm9XZk1KUWRrMVljUVRlcDVVT2NpY093bDJvaEtkT1NteWRCTUVlblBma3h3eWN3NWVhelRnamhkTnowMnhwMl9BdnNNYXFON3FDa3NQNUt4UGg1d255MzFub1lK0gG-AUFVX3lxTE5aVnE0alhQc3EtZGdQOTVJdnlmVHJsVmc2WUdyaFFuTWozMTFLT1g3RWJ1Y1REY0JwVm9sRzk3N0J4eEhsVXE0S2VWVF80d25BOTJBLWtibXBLajJCTHVJUXl6M1dPcURndWJQMy1HSkgwUlRsQ1d4dFh5bUVNME1iMndJVXNTZ3BsU0tlRF9LektGVTMxQUEyMUNTNkh3a1VfbF9IdHdUQWVOWGlKamMzVGYyRnRkSGRmTVBic3c?oc=5",
-   "source": "TechGig",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
-   "source": "Free Press Kashmir",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY to question Meta on December 28 over automated takedowns | India News",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYXc0SVUwakU1M3ZWUEhOQW91bjRrU0JyQ2RYX1I0cW8tVTAyQjQ4NEdEcFFjRXAzN2NEdWxheGktZzAybmN1eTRXTV9BTWV2X0lGb0VLS3A5eUxZd1U0MWM2cE9CcXlNUzc5eEpWSGEzaVJua1hZTndpaWlzN21IOXJYYzZMSm9TbHB5Uld6a19WTFNMaEFsdnEzRlB1Nzh2UEZVdGxoYkUyRXRkWk5KU2Z1a2EzRFVxZFZPTkg1VVN1WEnSAcgBQVVfeXFMTXBHV0RhbEZHSHh4ZDZjNy0tUjFCQUd1VDlkSVJEeURfZEp3Zmw0bFlnRDlVTThrUU1pcDhxYjM1N3p1ZVlYVUpyUXJQbElsZ2pZal9wWXUxS0dadWtyeVNtbE5sLW51d0V0RVZoMmxJcFU2ekdPdU80aUpCUFZhLVRsd0paNVVUVERlU3ZtbXlHdnpEakVfUWVmMFNUMUhGR1p2TzlPOVlCZVN0Uk9yQkZocEJKdm9Yc0NDN1MydHhLS0w5VUktbXU?oc=5",
-   "source": "Hindustan Times",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY proposes regulatory framework and safeguards for AI agent transactions",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWZnN0xGdVg2czFtTWtSRThOR3M0Vk9uRFJTWE9PbFFsQ2tBX2pNMkU1WjRyd3RRNDBjYzViMS1hbG5UeEdaMzhWQlFpRVdtRmdNTWUzdXc1Ty1oQkhtenlyQ0VRRUd6UXhlbElVUDFwTmc0ZW85U1ZVRDQycGZzU1EzeDRteVdEdHM3V2dVclBqQ3l6MmFselJJVmJ4QW5fME0yQ1pDb3pDWDR5YzExcEJoVjhVVDBDaGs3Q2ljZmpVY1o2Q3NBcdIBzgFBVV95cUxPMi11c1NOMkZkTUk2dXBkZFg4dVFqVDVxUFlUN0NoVy1aTkFJM0pIYWhpd1ZMdjNwR3d6eXB2MV9xckJ0b1IzUHpBNGhEeG55MDdCRnIxVEVVQjhwb2pCNzUzanZKX3pBemZ4RXRoV3NTUkdoeFBCcFN5RnUzb3RZZ21CWUowTG94S1NwU1llZVZhTnF5RWQ3Zi13N0dGT1hmNFlmMXRINFNpc0JLQ2VJMXV3SjNvYUpiRzlpd01ZRmRYTm9xaWtiSDRVNVhIUQ?oc=5",
-   "source": "TechGig",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Can you message Arattai from WhatsApp without switching apps? What MeiTY's proposal suggests",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmh3UkJEa0h4VURnbFFJck1HbDNKOG96SVo1eEcwbHQzUWZhUkRXWFhKLW8xUFZCUkhfMXhvanZBd0xWdmFqd01MbG8tUGVFQjJIbGcyRk1vc0xJZWRUYU5JOE5SdGNzSUxJVzVRSjRyS183a0VRRkN3Z091cG50YThWeTNsSnE5b1hnR0ZwaXRuY2ZRMTdyVXhtbUlEM3JZN0NRN0VCYlJWMmU4VUJIekp1Wi1uMDhteUh6cmUwOXZCdFBIVjNXTURydEVRZW96RlNPZzZ2UzVyWUFzMUttMEI1SdIB6AFBVV95cUxQNzNUR3g4LTRXV3FRc3Bhc0hwOTRJTjJLU0JyZzRpeGhodUN1YWROZzBoQnlVX2VLeUl0cFZsbkxnVFNzeVA1a2U3ZlExbVpsTl9SZm41YWVCSXJGaVFSOVFtYUgxSEsxT2k5d3JSMEt6YVBlQ2ZUN2pJVlJEd3M3ZldlZjRnNl8zTkpNTVdXU3doXzBSVVVZREpQZXR5dVR5VDNEYUt4RjUtaDVCR25pQzFVbGdfS0V1RlJJU0tHUDBiZC1memhiS1hJbVNraFExREdKakh2YjVqbEFVWEJ3eTR3M3kwcGot?oc=5",
-   "source": "Business Today",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY to quiz Meta on mass post takedowns on Dec 28 | Tap to know more | Inshorts",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVTVPUVNVV21aZ2ZRdE1XZ3RybmNmdlVZMm9COGJlZkVRZmdkdUw5ZUNERFhzSzFfM1lsdmJRNGliaXdza2JTZ0JsTGtXaHFlREFIWjk1THg2bEE2UGVRMjdXNFcyeUhtYU15dmtPVlMtNzhZM29TNFY1QlV4UlpTdlpDWGhTOUxrVEhCTmx6Y3lCVjBoQXl1WHV30gGfAUFVX3lxTE5ZMU5qQXJiZUhwdVBiTDFVTnF4QnI2VkNYeUdQcGVPeWRIWllZc0xXdXhycXdzTlBYTkpGZ0h4NXJBNGNua2xMcWJSaHBrVUJfanJRcXBSN2pFWXAwZkxvX2x1UEotQmtiemJma3RhYlRtWHJDWV9yTkpreS1HU093alUwQ3puWEp0RDQ1RmlhMTNld2pzbjMtamxrVl9vTQ?oc=5",
-   "source": "Inshorts",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY to question Meta on December 28 over automated takedowns",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaG9mZ2xzQTBCZGEzSDNNWDM0eXN6Tm5palFzdUN2bHRXX29SSlFsZk5tczA2WjVpQkVaNDRfUXpzYmQxbDNhVkktV09QS3pNSlZKa1UxOHgzNlpKM29Xb2RoVTNJM2RBdk5jVmxIQms4SmEtbC1XdXNRdHBDNnQ3cG9pZEh5Rl9xaDdXQzM3U0lDbElpU3h6WWRIa1oyQUd5RVI2RXRFMGd0WnhaY3RR?oc=5",
-   "source": "NewsBytes",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "AI regulation framework India: MeitY begins consultation",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1JjUDNUOTNacGdOQWU3UjJjY0pqdkZhcEMxS3hfb29rVFUtYXVUXzNieG9oSW85MHI1NTNrU2dkcHRZX2EwNy05eGRNdmtST0xCUTlvNnJ4dEpsWjYxZ0pCR2UwM0lsWjlXdW9TX083UG95a2dhSWpSeFVRNDdPU2l2cV9zRFp2a3I2amVubkZJekVLSmZMdmpvMU9VYm9LUWFhT0lBSXY5MjQ0VUHSAbMBQVVfeXFMT1hyWEQySGNxbzVsUkNSaTh6azBSY3JDQUVfWTluYlZCbWYtbXE3NE54OFZaSnFMbEtxdlo0S0wtV0dpSTV6dTdvcWtHZ2RyZncyVkNkaTU2UkVmWU1ramNNNVQ0OXZlVDVYS0pBRUZ4cGo0bUxUU1BOc0xvS2hmRHo3TFJ6MUVmOE1lUm9sNTRnSVJwOE5FZEVBY3p1d2U2c2I0aTdnaDlpUmc1X2FVVTZaVDg?oc=5",
-   "source": "Mathrubhumi English",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MeitY unveils AI framework to ensure accountability throughout lifecycle",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVlCMndoTGlrMTBIU3pJWGxZcDFBUGlhTmJyZnBmLWc0NjZNZkJ0MnJ6OVZ4SHk0TV9Fc3NPWUhHS2xUblAwR1RqZk9ESE9SdXdRRTdSLUhvd09lRExDSWQtMFAwUmRrVEpaQ1lpa3RaQ3lCSVpINVdFNmxMNVVrMVFlZ2c1dmk2ai1RVmI3M1NoYWRlOWVLUTFQVFlCaTdq?oc=5",
-   "source": "FlipItMoney",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Govt plans action against clickbait headlines, thumbnails: Proposal released to remove misleading content, ...",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1Jyb0JfLTNnTHZIcW1uNkxVXzRiSHdiRnNLOXVZYi1kQS1YOHFEOHN6dGNZSVVyUWVhX0lsVUs2am5DSDFqVWMtb1RHSTFkMzFvZUViZkV0QUJTM0FCa3hQbURGd0ZrSGNHYjQ2RWNMaDN0TThzVzdQSVJYVlFMN2dIX2pMb1VITWdVUExnMkVnRHdMcDcyM19CY0RxNjF3TWhnN283eG5xOGFhT0pWY1FIcl9Zb3lWMUhxdTc4VjhrZE9WTHfSAcsBQVVfeXFMTkRnMU0zR3J5d3huSjVWUG9lZTVnTjVhcDNtdFNGMk9HcjliTldYV2ZRS3lMd1ZiNU1JMXg0TEJCc2o5d2cxRDh0ZTV6YnNaNGltWU1hY0U0ZVRDalhJQ2ZxbWZITzBQTGJmdlV6WlNvRTAyaU5lODdvWUpSamNMSHRiQ2hiOHozRlVsV1FXbmJlbk1VekMxNkJKYS03VkZiUHNQU1g5Q1pLcTVfcFM0aGxyc2FQVFZveDFOSjV3WWhmNDZaX0M3Y2xSQXM?oc=5",
-   "source": "Bhaskar English",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Govt has no immediate plan to introduce comprehensive AI law in India: MoS Meity",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVzAtSnczdmh0R1VOdThoNDlweTJTclZMdnlhUXU2UmFXNWpoZWNVUGk0dDBKTmtKLTVJV1gzNnJibVc4WVBrSTRWQ1FfR1J2WEExRFh5dXQ0TTNic0o4OUVrS0NadG5DaVVBXzRqQWlXUDRZdl9ZYWFRNUxaYzM5RnRZdl9mamkyX3pCd1d1S1NNRDJDTGVQRjVoYTlub0ZpTHFSb3BqYjZ2QWw4UXVfU3VQWnZNZ0liaGE5U0xVbWJmcTdGWW1oZjBWNlJ3LVZlb2d3X1ZzVjdGWjZzNzFJbHpB0gHnAUFVX3lxTFBxM1VFeEZGQjdoUVdkQ1djMFBMVExTUjhReW4teVFsd3YtX203V1I3Y29iU0QxUHZUY055d2o2T0dXS055MXlnVmFXcUhoUkpPaHlzM1ZWR3Y2dllkeWkxSGZMMXB1ekQtOWlWTlkxbUw1cE4zdXRvU0JZQ2dwN3NZSnFtb2N3QjRaSHpESENxanBNY2xiN20zVEFhS2NQMUVpajhQd0lncldkcVprUERCYUVsUDlVbEFLb1prcEJIZkpkYXFpU0JDVU83VVNEa0RiaU1lM2plWEhUY1ozRlY4aTRxSUxTVQ?oc=5",
-   "source": "ETLegalWorld",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "India Proposes Comprehensive AI Regulatory Framework",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2Z1c2cyNkRJbkdCS0tCM2dRX1EwdHo4X1ZLV0FQWXJ3bHpHSWJSS1ZCX0Vxemw0aTRPTkhKVzNCY3FraVE4TjJSR0tHdVM2MHVYbTZtRFEtLTdtbEQ1SEVrQkNDeWJsdTlEWFZSM0FXSmJSNm5QbzVYVTVIZW9QUDRWVWY3YnZ6eGdPUXhiQ3ZFRkZyTVdWQ1FmRkE5U25xX2JXQUZ4UEVhSklOTklqZm53Vld2dUw3SFNIcdIBvwFBVV95cUxNQ1VyYlR6eXRMNW8yX1FlaXdSUEx4SDBTbm5sVk1qR2s4Vmhkem1GLWtUVDhyYXhWdmtwLXY3bml3Zi1xb0VFOFlWUnQwWHFDcW5xMnY5LS1EZ01WeHNGNjRiaTY1bFY4MUR6UnV0a0w1NC1aQUJTRnQyZ25jYlBUalNqRVdRQk51UDVkenpjb09fd0dRbjBDMnh3RXZlT05SOS1PYWxFT3ZVZmppZGlGeElHMXFCZ0VPWnhuWW9Kaw?oc=5",
-   "source": "Rediff.com",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "IndiaAI Mission Organises AIKosh Workshop to Strengthen India’s AI-Ready Data Ecosystem",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFF1dElyanFhM1kxb0FtTGg1SlZ2YThvRHVqYlNoQjVsS2hRM21LYldJbGU3bXBLUFFpanFvbkttNXg2UkMtTjA0djQ1R0g0WjJlLVQ3MklkcU5hWUU2emx2NUl1M0dKQnMtal9wS1pDbEJyRk5lTm8zc3dqcm8xTjZuUzRBRW14ZHVVcUlfS29LbUZqZGdXZDh3XzBtUFQ0elZDTkUybUxKU2ZIdlZkRWRR?oc=5",
-   "source": "DD News",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legall",
-   "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOYzBldG5WOGF4YWJmVnlYYnF1dDV1UFZFbktJeGtXOUhyRWd2cWlsZmNabUpTbUdzUGxjTC14dld5a21WRHBpT2Z5YnhDVEpZSzVoYlREbElNYzh1T0E3aVhWRXZjN2ZSaXRNVHZTWW5Bdjg4ek43QjZyZ25EVXJoQUpvcHdTaEJMUW9WbjN6VGk5TTFBMG50STlScDhDRTdUUGxZcXhJcWw4UHNSSGRlajNsOXRQcFNHeFA4ZEhLdlZFN3JZVkEtTk5uRmlQMmZVTjR2M05memFsakhCMXFxR3VvS1hUVU1CZnJqS0pRd3I5aUdONGhHRV9ZSFh2T2tnYVJYTFp5bEs0OFY3MXJWTDVMTXZrUTZBZWtXVVRkWktNVk1uMzUyVnlzYkVMX1JDWWlQcEtVYWVWN3pfQ2dxWmx4TlJSZHNrVDNEdVd5WWVDNzlUOHNHcDRKQ3B3LVg2U0hNbGdneHpPZVhQNFNhMUNKS1d1elpPUGFFbTIyYlp0NUdfczRTaDFfUzlwQUJjMGlzcVJpNXBqVXdmamxFc0JENEN6RFlnYXQwTWJlV2xlSHpLWUNSNnB30gG_A0FVX3lxTE8xaU9ZdXNFVS1WdHlDd0N6NzV5QTZ1XzdnX3ptZVJOTHFsWFlmZWZlYkxqTzdOTzdOZTQ0X1p6bkpTV1F0LWFWNUdoc1lLa3IyU0lEcGlwR2hZNzNlRjBFRHFpM2RTNUFlVWNHajEwUS1nNW1UNUI2V0tzLVM2ejBMTXJYNkd4MDlhNGNsTGVTREphVzdBRVRRaTJrU0xzUlo0M3hHOW5xWlJ0ekhwRDBTeWNhWWpFZ0Q3ei00RDJMdHE2S29FeVFzS19EOTVrV0wxVlVjQmpGb3JfRVNoaU1BNml4R0M1aFlBR1FVLWtkSTRadUdtOFIxLUJ1MjhRX1BLUnZpVF9YM2V1OWpRS2NrT2ZJd29sNEVfNVhDdHpHMGptQ2V2N1UwNHhCY0dOV2taMXNPbTduTkR1aU1oME1UaGxwQktLTjNiN3hzcG9ZS0FMdlFyWXF0SXhnejVzY2FscmR2eHRDUmRHUklvaTdZbjR2alB0Tl9NdXhGZllWXy1tUDRyUVJNZEhMZkU0WmpsZmROTG0zZXdPc1hnLVAwdDllRXpiZXRxTkppVW1DS3YtUWtKQWNNU1IycGZPTQ?oc=5",
-   "source": "The Times of India",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "BSA urges government to align AI governance with global standards",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1A2LTlmU3V5d00tdFZGanFvN0J2ak9iUnk1ME9uem5NRDhIMDJJcmZaVGlCMkhobEkxaHRoLXhFNnFlWTNVRkFldHZSSXVwdTQ5WDdoNEJBR1BYUHdBV1pwOXJRX2xmSHlsVV95aU96VlZrZlM3M2dma1pYV1dSNW81bU9iT212SU0xSWZqZWVYVmwzUEpaZnNJOGJSeEg4dmZFdFJRLVVrV0R3aHBlTw?oc=5",
-   "source": "Deccan Herald",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Sheikh Dr Mohammed Al-Issa discusses interfaith unity and AI regulation - India Today",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnllQXdCd285Yml3d0d0bDF0QXZIRktEVWtyQUN4bkNUQk1oRF9MSjJVN3ZTbjJ0T29SSVJlemVjUUpnaVRkTFN0R2xXNGJrdV9pRFIwR292Yk9STjZRbUpnaDYtVGtXVnRVVnFXcWV0bWdjQlNUU0VRVDJWOEJ0blZiMVNpLTUxckxfS29VNW1pM0VhMmVVUDNtTTRIYzlkamY2Z0tab2owLTF4NU1jQTMzQWJBY19qanl6bFJ0VWR4US1lelJyNkdhclpJNUhu0gHWAUFVX3lxTE01cHEzQUxtMVpva29IMnJLT1J0dkFRQ1FmVE5WYkl0QVRIa3JOYUV3MUJlVnczaWZwOGh5WFo2cGlHNHA3UndvU1Q5SmFjM3ZoTUpELTZUZVNBSXFzZTJlLXp5TEZ4Vlk1Vk5MR2xvemY5YzVRYVFpeVFEZktVS3FjZjFBMWQ3X0lWZ3pUX19vdnJWMkpVdndqWk0tN3otdGJwOEl0bGFMaDloanNyRVpUV3VCZmpkSW5lMWhBZ0R3XzlaZFdjQTVBanZRTGhWNlRsUVJJMFE?oc=5",
-   "source": "India Today",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "PM Modi explores Artificial Intelligence innovation exhibits at India AI Summit",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmNEWTJOcGJfV1kyUnJCRzFwT0R4QlNEdnJGZFZ1aGY3bXZ5RENYTFE1cUNUWU0xM2cwLWdMN2RFckE5aTZIcXZjSUdlOXE2ZFR0YzFOTV9tRjJNMjI4X1lYR3BORm1Gb0h6WWdCNWdYdWt3YlUtVkJjNWQxODcwaVdjeS1qU3NHU1U4ZDM3YmtYLVIzV0h6MHJNa0VISlRaMi1sVi0yZTE?oc=5",
-   "source": "DD News",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "OpenAI's Sam Altman renews call for federal AI regulation, says \"models are now smarter than people in some important ways\"",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTE5YOXYyRzViNW1EdXF3RjdwUjRkcmtJRDJ1SVBjRURZOW80TUhRUGZLcHBqbEZLZ1BGZkRCRWhtWElLeGN5aHpYdE45WktCN3dWUlJwQWdfZmFvME04T1EwNVJHMWY3M3NMbnhjRm93YUxfRkdfeDhNbnM5eXgwMWxFbXl5dGR5dGw5R2VHcVowT3dRTkFNYWZPWTgzZ1VTR1B4WE40MkdRU3piX1RUMW5VOThYYmYyTlR1M2pCTG1EV3dsVFlBT2NNVUxQSldNU0hqeVBUbHo0RDdDeW5PcEJ2b1RiYWxw?oc=5",
-   "source": "Connected to India",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Only 27 of 244 IndiaAI labs operational across 23 states and UTs",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalZUQ29zdHFXbHItSXhlU2xEWmRGVmFmdlpKQ044MFZaSFY3a2JTTlZwemthU1NEYjdiNzJXTVFJNXdkZDU3WFo5c1Z3WlZhY2NiLUtVRE9IbFd0eVhsVi1OWjItdmdFckJGZWpZMTdqTGJPS09sU0dYX0h3OUUwdVBKS2dKRC12QW03b0tLUE5OT0ZiZ1ZNczd30gGnAUFVX3lxTE5xZFl6VjhiNTlPQldFb2FvNHBZUEFJMHpWR2F5c1I5U3lKc2t2MjdCbF85RnRZM0VIRmZJc0NYY3EzQ2M0cTlJT05lSkU0eVoxaExLaHB3ZDJpd1hfMzVPVTN0WkxFYVFYdlBMcHNzRGl2UFpqbVhpTkR3SFFwU1hHVVFwcVJyRnRMT01YYUgzdDRGNFlfN1BCV0ZqZnJDLVl6d0c4SzJB?oc=5",
-   "source": "EdexLive",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "IT Ministry releases consultation paper on AI regulation",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeTZTV0t1dUVrR3JVN1hKQ0dwY2x4S0ZSUXZWbWpBZWhfM0YzOVNObGpaUkVucmx1d0I2Y3F4cjFlQTdPZ1Z2MlM3LXZhME4xRFBmQU5vcVNoNUJfNWtZWWxleFZub21vakNWcEZLNFFiWUxYZTh2X2JvM3pKdTQwMnZiY3hHX3VXYkhr?oc=5",
-   "source": "FlipItMoney",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "India data centre capacity reaches 1,800 MW as power demand grows",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTzVLZjN1VG12TnZRdzZVUVdGcTdRTmJONkQ4UXd6bE5FTDNscjFONEJPSG15ZVlvdzY4WE8xaG9ub0xMMTg0UXVMZ0FucUJqT201UW9oZmJuN3dnakd6M2IyMlVNQ2lLVHZ6ODlpa3VkN1hmMGJKaW9vWjR2SU1vdzdSN2FYTXNlbG5yVE1UVDFtT3ZpYllQbTEzNkpKMGR2U3Z2cmZlclZvQUl5R2xoeXJmTU51TzUzYVFhNHJER0lVc1JqT002ZDhfNm1WdU5WdmRQQWlkTHQ0V0JNVTlXMFVjS2V5SkR6UnFnYTBMQlQxaFhUZS0ycNIBwgFBVV95cUxNNk11engyVmxRc21IOEpnV05Pdll1emJ4eks5a3QtcWxOQkJpb3lvQS0yRkJWSEJraUZTNFNCdHdQbHZIZmNhZ19ucWpnZXBOX0ppNjFKRG90Y1VhTnBhelhhRzhWUU1vWTdDNldPbzI5WGpPeFM5MGs1S0o5eWJWSGFWMUtvR1BwSUZaMEZRcVl1c043MWp2NkZFYnI3VmFVMEFuRHhxSzhMQTM3OEJvd2hUSHI0N1JpT0R4aGdZTkw5Zw?oc=5",
-   "source": "TechGig",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Sam Altman Calls for Comprehensive U.S. AI Regulation, Says Models Surpass Humans in Some Areas",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0ZacUxiY0hUQnVrTUYxZE52eVB2OExhdFBZWnV6aFhYZWdneDNfZjUtYzdVazFnMDkyTXJzdVZQOXlva0NERnk2WEwxck5ISmM3UGJsTnZ3VFV4UllwRm5XcmctbDR5WlFrTUNGNmdEdUdIUzdNdXlmYkRHOGxaNUlQelJaRXc5NExndGZZSGd3Vk5wZUNROXFiSlpZSnFIdkhDaEI4LU5zVVlRVUNzM0JjS1NKM1VrbGZhblJEMEpTQ2doN2hYNFRxUzExN2xxQTNKNm4wek1YMGZfWnloUnFDVnMtQy1ISVFGUg?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Thailand: Expanding Digital Identity and Strengthening AI Governance",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGVfSXBHV1RQYXozam5qX2JpZ2U2WWl4SEpJYW9VQXVVd1Vpd095Q29zSGg3RnVZQzlMeWFSZmtqMnR0bWtwdWlKbXNFVm93MUYwR21hckwwZHplYmxEdVkxWUtuNVFIT2RaMEtIVUQ1QjBXVTBhZXM5aElfRmRYZVdZeHo0T0h5c3htRWV5N1k4TE1qQnp3?oc=5",
-   "source": "OpenGov Asia",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Economic Survey 2026-27 To Feature Dedicated Chapter On AI Regulation",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2xPcVNSZXN2RkNVZzNPMFQwR3Mza2gwVWdMR0haZkZSTUtNSG9aNTBFSzczZWp3SFFhSXJVR3JERU45WTF2QlNZNG1DaFl4NkFyZDVfRzR6NWtIdDNlczE2OVN1dUVkRkxEcHI1MmJIZ0RzLTJuaEFCSF9KX3RNLVNIT25YR1ZYQ2J5V0tDcTkyV0ZsSDVaYWZFcGxzNFdL?oc=5",
-   "source": "Mena FN",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "AI Regulation, Safety In Focus As Economic Survey Plans Dedicated Chapter: CEA",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM3RtX0gtaUlwQW1nVWRCaDltS0hZVWY3MklQUjB2c1dMVUFPWEQtWFY2QzU1SFZLN0ZRV1ZsMDhWZFpEaW4xWmt3MDVzRGpOZzY0dUZPX1hkZk5nN0hLWWJkLXZYZTlrdll1ME5CUXpIaGxZMEJVTF9ObzJRWXlvRTAxdXYyME5TRUNhd0tNU3I1aXhXUWdnOHRmLW9CRE55MFBGdW1LbDFmSkd4amU1MWFwdzRSMm0ycUNmWU9YWUJHbVY4M2ZyRGVQYnVlR3Jod05XX2pNQUdpVmZfczUyWnd30gHnAUFVX3lxTE5iMndkM2tkb3VIbzU3S2h3em9XM3FHUEtvSEM1SXI3MkI1TFJ0TERwbHlLaDlsQ2N6SE5hLUljNTdYVHB1SHhXNDJNMmVxNmNIbW1MSklURUMzaXUxaHI3V3ZqSm9lT0h6a3hKRUdpM0t0T2I3QWR5T3h2Q2xVOTNuY0xDMjlWU2kxNzIwYm9GdkoyOFktZTF2aEVVblZQRzkySDBuRWxyUjRFSGI3OUZfSXRxSE1scUV1dXZXSnhGYUxva1pDRDBXTXRFeHBmT2pEUG1IclducTBGcEdjV3pYZGV0UlBWcw?oc=5",
-   "source": "Times Now",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "AI regulation consultation faces calls for clearer rules",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50cXluZEVIWFk3YjlIUDBPQmpOSUNwZkpSZXFCQ0UyWDdZalAyS0N3VmFtRC1hcXZramRIWHdhQWxyRWV6b0N4akxuMTA3d2pKWlMyTkNEOGVFdGRWOUpWVW5uNnptRmc1VnVNQ0Y4VmhKaklpZFVhQ2R3?oc=5",
-   "source": "Urban Acres",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "OpenAI CEO Sam Altman urges federal AI regulation, says models surpass humans in key areas",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTjQ3S0hab3Z1TE95OVQ5ZmRZX0JheDNLaElna0VIdFJtMDA2elVDM3ZmYldvMjY3SHh3dGxidy1Zcm5PUzUwSkpsNzhCYWpQWmJWUURWNU9yQ2gzaUp3bVNZMThNTWR2R1pjLXNiUm14d2d5TGNIdDlPSXIxQUlXbGhra0d5VlVCcFF3WGdQOXUwNl9uSnpIMkV3UldrQThwTHpWNWpiamNjWVBaXzNNNWo4dnJSY01XQmxXa0llWGU4T3dYcXZVSnZWdVpyS01qUVEzNXhLczUxN3Y1ZEoxX09RdnVUQWZEUkhRSGlaRVJzejREZEVuam9Zem5nLU52WmhSU2w4eEQ1X1E?oc=5",
-   "source": "Dailyhunt",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "RBI intensifies cyber vulnerability tracking, IBA plans frequent meetings with bank CISOs",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaHNwYktrcEdUNHBVMlNZZXJqQk1GeUxDM1FBeGMwOGZjQzY5SDJKdlltaFUtZVVCcE9nVWxFZ24tcnBzOXpzZEpYYlE3YndxaERhck1hcnBpM0hQZWdfX1drRUt2UGN1aXJtai1uVEdtbVo5ZXFiZm5rUUFtR1ZMNUU4M1BGWlFuamJ5LTdNUWFIYlU1Y3pzdVhzeHd1dm9aT3dhWEVZaTdIN08tcXI1dE5nOGI3Y19yQ1UwbEo4SlE0bkdXTUZQZ3hFR2FjektGV0JsQTd2cHVtUlpsRHVGaVIzVdIB6AFBVV95cUxOR2VlZU9STkRYSjJMU1RlbHpya2F1TEQtVXRFWndUbms1ZU1vQVBVajBNNkNRN2FvZThSdDQ1X0pIbFFaeWRDTHFRNXhXNUttMUtKSG5XTzBkY1BMQVROQTdnZnRVVHBiTE1CakZLWjlEVk9WZ2dFQ2JGTjFHd25QTzdDQmVjMC1hLTFfZFhydHl5WGlubXZHbnp2M0xzbjF2d3VtZFBIbF9TZFRqNXBvQ0RVWmoyX1J0QUVXcW9rQjNBWUVFRXRIejNXWnpRUGV3ZHZxVmtSbzVobm12Uks1WjlOUEY0RWZC?oc=5",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Lost Money To Cyber Fraud? Here’s What RBI’s New Jan 1 Rules Mean For Your Refund: Check UPI, ATM Norms",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0MySTJsTjk4VXZWd3ZnSWozenhvNlBfZjZmXzQzOGR4SXNhcVJjUC1KSHZtWkJ2azVzVHZ2NkYwVDBOblpqenBWS25IenYyMXJERmIxVXY1dzgxOGZsVDFqV0xIeGMxT2JvTGJSb2NMdUFra1EybG90VFYxbjV3VHp1N21icW9SX3NuRGhycXZScjFTTmVJZU5VM0FNX25OTHJSUkQ0WUxXenRBNEdtMlR0ZUpxZzROMWZwRDJKblhENGtUNElpbHNvNnp1WVR6MDJwTWxNOG80eGU4anfSAeYBQVVfeXFMTWxEOFpkTTRXTXVvTTBobnpFS0lFVzAzMmI2Q0J6Ylp6UmF4eVF6WUc0Y0U4WmdXRDZtWmVYTmw5LWJDX211ZzJudktrZF9CQTJFY1RaNGxGUnY1elJBRDJFYVg3TlFSMndQZVNXSVU3ZzItaTB3eWNUQmhCVGUxM2doNFFMZWVtWm04ZVJrazA1NkhlYjAwdGV6RG04Z3FmcFZmSHRaaTNEa1czcGlZeFBaWnRCR3lWb3oyNWQxTmhOaHhYLW45LWh5cEtrVm9maGl6Z0xjeXlqaVpuTmdWVW1VVlp4cWc?oc=5",
-   "source": "NDTV Profit",
-   "date": "2026-12-25"
   }
  ]
 }
